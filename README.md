@@ -122,6 +122,8 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [Dask](/dask) — Library for parallel computing in Python.
 * **AI Applications:**
   * [takollama](/takollama) — Local LLM integration and agentic AI application for biology (packaged with `uv`).
+* **Agent Skills:**
+  * [science-api](/science-api) — HTTP API clients for 32 bioinformatics databases and services, from the Google DeepMind science-skills collection.
 ## FAQ
 
 #### Why another biocontainer project?
