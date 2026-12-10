@@ -132,4 +132,4 @@ docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.0.0 \
 
 The upstream science-skills are published by Google LLC under the Apache License 2.0. The upstream `LICENSE` and `SKILL_LICENSES.md` — the table of per-service terms of use — are installed at `/opt/science-skills/` in the image.
 
-The upstream skills require the agent to notify the user about a service's terms before using it, and to record that notification in a `.licenses/<skill_name>_LICENSE.txt` file. That protocol belongs to the skill documentation in Tonina; it is not enforced by the image.
+The upstream skills ask the agent to notify the user about a service's terms before using it. Two clients enforce this in their own output and the notice travels with the data: ChEMBL returns a `_license_notice` field stating that the user **must** be told the data comes from ChEMBL, and openFDA returns a similar `_license_notice` pointing at its licensing terms. The image does not add or enforce any further notification mechanism; the per-service terms are documented in the Tonina skills that use each client.
