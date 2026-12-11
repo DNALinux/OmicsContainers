@@ -1,0 +1,35 @@
+#!/bin/sh
+# List the skills bundled in this image, or show the usage of one.
+#
+#   science-api list
+#   science-api uniprot_database
+#   science-api uniprot_database uniprot_tools.py --help
+
+set -eu
+
+case "${1:-list}" in
+  list)
+    ls -1 /skills | sed 's|^|  |'
+    echo
+    echo "Run a script with:"
+    echo "  docker run --rm -v \$(pwd):/ftmp -w /ftmp \\"
+    echo "    dnalinux/science-api:1.0.0 python /skills/<skill>/scripts/<script>.py --help"
+    ;;
+  *)
+    skill="$1"
+    shift
+    dir="/skills/$skill/scripts"
+    if [ ! -d "$dir" ]; then
+      echo "unknown skill: $skill" >&2
+      echo "run 'science-api list' for the available skills" >&2
+      exit 1
+    fi
+    if [ "$#" -eq 0 ]; then
+      ls -1 "$dir"
+    else
+      script="$1"
+      shift
+      exec python "$dir/$script" "$@"
+    fi
+    ;;
+esac

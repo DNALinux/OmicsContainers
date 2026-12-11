@@ -23,40 +23,66 @@ The other 8 upstream skills are deliberately left out, because they need a diffe
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/science-api/general
 
-- **`dnalinux/science-api:1.0.0`** — the image described above, built from `debian:trixie-slim` with Python 3.13 in a virtual environment at `/opt/science/venv`. The scripts of the 32 API skills are installed at `/skills/<skill_name>/scripts/`, with their `references/` directories alongside. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.
+- **`dnalinux/science-api:1.4.0`** — the current image, described below, built from `debian:trixie-slim` with Python 3.13 in a virtual environment at `/opt/science/venv`. The scripts of the 32 API skills are installed at `/skills/<skill_name>/scripts/`, with their `references/` directories alongside. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.
+- **`dnalinux/science-api:1.0.0`** — the earlier image, with the same contents but the upstream scripts downloaded at build time rather than vendored. Kept for reproducibility of earlier work.
 
-The image version `1.0.0` is the version of this container. The upstream skills version it carries is recorded in the image labels as `upstream.version` and is pinned in the Dockerfile through `SCIENCE_SKILLS_VERSION` and `SCIENCE_SKILLS_SHA256`; bumping either requires a new image tag.
+The image version tracks the upstream skills version it carries, so `1.4.0` means the scripts are the ones published for the upstream `v1.4.0` tag. The version is recorded in the image labels as both `software.version` and `upstream.version`.
 
 ## Building the image
 
-The scripts are not vendored in this repository. They are downloaded from the upstream release tag at build time and checksum-verified, the same way the other containers here fetch their upstream sources.
+From `1.4.0/`, the upstream release is vendored as `science-skills-1.4.0.tar.gz` and unpacked from the build context, so the build needs no network access to GitHub or to the upstream repository:
+
+```bash
+cd 1.4.0
+docker build -t science-api:1.4.0 .
+```
+
+The tarball's SHA256 is verified on every build, so a corrupted or substituted file fails the build rather than silently changing the image.
+
+For a multi-arch build use buildx with `--platform` and `--push`:
+
+```bash
+cd 1.4.0
+docker buildx build --platform linux/amd64,linux/arm64 \
+    -t dnalinux/science-api:1.4.0 --push .
+```
+
+The `1.0.0/` directory is built the older way, downloading the upstream tarball at build time and checksum-verifying it:
 
 ```bash
 cd 1.0.0
 docker build -t science-api:1.0.0 .
 ```
 
-For a multi-arch build use buildx with `--platform` and `--push`:
+### Updating to a new upstream version
+
+Create a new directory for the new version and vendor the upstream release tarball in it:
 
 ```bash
-cd 1.0.0
-docker buildx build --platform linux/amd64,linux/arm64 \
-    -t dnalinux/science-api:1.0.0 --push .
+cd science-api
+curl -fsSLO https://github.com/google-deepmind/science-skills/archive/refs/tags/v1.5.0.tar.gz
+mv science-skills-1.5.0.tar.gz 1.5.0/
+sha256sum 1.5.0/science-skills-1.5.0.tar.gz
 ```
+
+Then copy `1.4.0/Dockerfile` and `1.4.0/science-api` into it, update `SCIENCE_SKILLS_VERSION`, `SCIENCE_SKILLS_SHA256`, `software.version`, `upstream.version`, the `COPY` line and the tarball filename, and update the "Available images" section above.
+
+Note that GitHub's auto-generated tarballs are not byte-stable across time: the same tag can produce a different archive if GitHub changes how it packages them. Verifying against the SHA256 of the file committed here is what makes the build reproducible; re-downloading and re-hashing on each upstream bump is the step that has to be done deliberately.
+
 
 ## Running a skill
 
 Every script takes its own arguments; the upstream `SKILL.md` for each skill documents them. The general form is:
 
 ```bash
-docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.0.0 \
+docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.4.0 \
     python /skills/<skill_name>/scripts/<script>.py <args>
 ```
 
 A worked example, searching UniProt and writing the result into the working directory:
 
 ```bash
-docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.0.0 \
+docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.4.0 \
     python /skills/uniprot_database/scripts/uniprot_tools.py \
     search "insulin" --limit 2 --format json > uniprot.json
 ```
@@ -64,9 +90,9 @@ docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.0.0 \
 The image also ships a small helper. `science-api list` prints the bundled skills, and `science-api <skill> <script> [args]` runs a script:
 
 ```bash
-docker run --rm dnalinux/science-api:1.0.0 science-api list
-docker run --rm dnalinux/science-api:1.0.0 science-api uniprot_database
-docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.0.0 \
+docker run --rm dnalinux/science-api:1.4.0 science-api list
+docker run --rm dnalinux/science-api:1.4.0 science-api uniprot_database
+docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.4.0 \
     science-api uniprot_database uniprot_tools.py search "insulin" --limit 2
 ```
 
@@ -86,7 +112,7 @@ Pass them with `--env-file` or `-e`:
 
 ```bash
 docker run --rm --env-file "$HOME/.env" -v $(pwd):/ftmp -w /ftmp \
-    dnalinux/science-api:1.0.0 python /skills/pubmed_database/scripts/pubmed_api.py ...
+    dnalinux/science-api:1.4.0 python /skills/pubmed_database/scripts/pubmed_api.py ...
 ```
 
 The scripts that use `python-dotenv` load `~/.env`. The image sets `HOME=/ftmp`, so with the standard `-v $(pwd):/ftmp` mount that resolves to the `.env` file in the working directory. A missing `.env` is not an error — `python-dotenv` silently does nothing, and `--env-file` works regardless.
@@ -113,17 +139,17 @@ A few skills mention optional local tools in their upstream documentation. None 
 ## Smoke test
 
 ```bash
-docker run --rm dnalinux/science-api:1.0.0 science-api list
-docker run --rm dnalinux/science-api:1.0.0 \
+docker run --rm dnalinux/science-api:1.4.0 science-api list
+docker run --rm dnalinux/science-api:1.4.0 \
     python -c "import polite_http, dotenv, jmespath; print('deps ok')"
-docker run --rm dnalinux/science-api:1.0.0 sh -c \
+docker run --rm dnalinux/science-api:1.4.0 sh -c \
     'echo "{\"results\":[{\"name\":\"A\"}]}" | jp "results[].name"'
 ```
 
 A live call that reaches an external API:
 
 ```bash
-docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.0.0 \
+docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/science-api:1.4.0 \
     python /skills/uniprot_database/scripts/uniprot_tools.py \
     search "insulin" --limit 1 --format json | head -20
 ```
