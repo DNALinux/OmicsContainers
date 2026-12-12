@@ -105,6 +105,7 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [Cellpose](/cellpose) — Generalist algorithm for cell and nucleus segmentation.
   * [DIPY](/dipy) — Computational anatomy and diffusion MRI analysis.
   * [JBrowse 2](/jbrowse-2) — Next-generation genome browser CLI.
+  * [Spindle](/spindle) — Rust and WebAssembly genome browser, served as a local web application.
 
 ### 8. Utilities, Runtimes & AI Tools
 * **Genomic Utilities:**
