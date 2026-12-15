@@ -94,6 +94,7 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [CheckM2](/containers/checkm2) — Assessment of genome bin quality using machine learning.
 * **Transcriptomics & Single-Cell:**
   * [scRNA-seq R workflow](/containers/scrnaseq_r_workflow) — R environment for single-cell RNA-seq integration and clustering.
+  * [single-cell-rna-qc](/containers/single-cell-rna-qc) — Python QC pipeline for single-cell RNA-seq data using scanpy/scverse best practices.
   * [BLAZE](/containers/blaze) — Barcode identification from long reads for single-cell gene expression.
 * **DNA Methylation & Modified Bases:**
   * [DNMTools](/containers/DNMTools) — Analyze DNA methylation from WGBS, RRBS and Nanopore sequencing data.
