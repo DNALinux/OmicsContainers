@@ -18,12 +18,15 @@ ENV DEBIAN_FRONTEND=noninteractive
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
+        build-essential \
+        python3-dev \
         python3-pip \
         python3-venv \
     && apt-get clean \
     && rm -rf /var/lib/apt/lists/* /tmp/*
 
 RUN python3 -m venv /opt/scrna-qc \
+    && /opt/scrna-qc/bin/pip install --no-cache-dir --upgrade pip setuptools wheel \
     && /opt/scrna-qc/bin/pip install --no-cache-dir \
         anndata==0.10.9 \
         h5py==3.12.1 \
