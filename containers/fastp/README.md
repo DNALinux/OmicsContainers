@@ -10,7 +10,7 @@ This directory contains Dockerfiles for **fastp**, an ultra-fast all-in-one FAST
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/fastp/general
 
-- **`dnalinux/fastp:latest`** — currently points to `1.3.3-conda`
+- **`dnalinux/fastp:latest`** — currently points to `1.4.0-conda`
 - **`dnalinux/fastp:1.4.0-conda`** — fastp **1.4.0** installed from bioconda into a Miniconda installation at `/opt/miniconda3` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, working directory `/home/dnalinux`.
 - **`dnalinux/fastp:1.3.3-conda`** — fastp **1.3.3** installed from bioconda into a Miniconda installation at `/opt/miniconda3` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, working directory `/home/dnalinux`.
 - **`dnalinux/fastp:0.23.4`** — fastp **0.23.4** installed with conda from a Miniconda installation at `/root/miniconda3` on `debian:bookworm-slim`. Multi-arch, runs as `root`, working directory `/data`.
