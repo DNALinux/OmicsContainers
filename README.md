@@ -102,6 +102,8 @@ Containers are grouped by category. Each name links to its directory, which cont
 * **Proteomics & Mass Spectrometry:**
   * [OpenMS](/containers/openms) — Tools and C++ libraries for MS/MS data analysis.
   * [DIA-NN](/containers/dia-nn) — Processing data-independent acquisition (DIA) proteomics data.
+* **Structural Biology:**
+  * [via-align](/containers/via-align) — Fast search and alignment of protein structures.
 * **Imaging & Browsers:**
   * [Cellpose](/containers/cellpose) — Generalist algorithm for cell and nucleus segmentation.
   * [DIPY](/containers/dipy) — Computational anatomy and diffusion MRI analysis.
