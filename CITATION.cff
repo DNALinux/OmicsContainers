@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: OmicsContainers
+message: "If you use this software or these containers, please cite it as below."
+type: software
+authors:
+  - given-names: Sebastian
+    family-names: Bassi
+    affiliation: Toyoko LLC
+    orcid: "https://orcid.org/0000-0002-2241-2001"
+  - given-names: Virginia
+    family-names: González
+    affiliation: Toyoko LLC
+    orcid: "https://orcid.org/0000-0002-1725-001X"
+  - given-names: Genrietta Y.
+    family-names: Rozenberg
+    affiliation: "St. John's University"
+  - given-names: Facundo
+    family-names: Mercado
+repository-code: "https://github.com/DNALinux/OmicsContainers"
+url: "https://github.com/DNALinux/OmicsContainers"
+license: Apache-2.0
+version: v1.0.0
+date-released: "2026-12-18"
+keywords:
+  - bioinformatics
+  - containers
+  - docker
+  - genomics
+  - omics
+  - dnalinux
+abstract: >-
+  Multi-architecture container images for bioinformatics and omics workflows.  
