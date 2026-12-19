@@ -13,7 +13,13 @@ authors:
     orcid: "https://orcid.org/0000-0002-1725-001X"
   - given-names: Genrietta Y.
     family-names: Rozenberg
-    affiliation: "St. John's University"
+    affiliation: St. John's University
+  - given-names: Diya Sandeep
+    family-names: Nair
+    affiliation: UC Berkeley
+  - given-names: Tristan
+    family-names: Yang
+    affiliation: Keck Graduate Institute  
   - given-names: Facundo
     family-names: Mercado
 repository-code: "https://github.com/DNALinux/OmicsContainers"
