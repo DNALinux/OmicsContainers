@@ -190,6 +190,12 @@ Yes, every file in this repository is un the [Apache 2.0](http://www.apache.org/
 - [Diya Sandeep Nair](https://github.com/diyanair30)
 - [Facundo Mercado](https://www.github.com/Facundo1224)
 
+## How to Cite
+
+If you use OmicsContainers in your research, please cite:
+
+> Bassi, S., González, V., Rozenberg, G. Y., Nair, D. S., Yang, T., & Mercado, F. (2026). OmicsContainers [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25403044
+
 ## License
 
 [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0)
