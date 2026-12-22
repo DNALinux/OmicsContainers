@@ -105,6 +105,7 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [OpenMS](/containers/openms) — Tools and C++ libraries for MS/MS data analysis.
   * [DIA-NN](/containers/dia-nn) — Processing data-independent acquisition (DIA) proteomics data.
 * **Structural Biology:**
+  * [pyDOCK](/containers/pyDOCK) — Molecular docking and virtual screening with UCSF DOCK 3.8 in Python.
   * [via-align](/containers/via-align) — Fast search and alignment of protein structures.
 * **Imaging & Browsers:**
   * [Cellpose](/containers/cellpose) — Generalist algorithm for cell and nucleus segmentation.
