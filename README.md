@@ -60,6 +60,7 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [Minimap2](/containers/minimap2) — Versatile aligner for genomic and spliced nucleotide sequences.
 * **Sequence Search:**
   * [BLAST+](/containers/blast) — NCBI tool for searching nucleotide and protein databases.
+  * [LOSAT](/containers/LOSAT) — Fast Rust reimplementation of NCBI BLAST+ local search and database tools.
   * [DIAMOND](/containers/diamond) — Accelerated BLAST-compatible sequence aligner.
   * [HMMER](/containers/hmmer) — Profile hidden Markov models for protein analysis.
 * **Variant Analysis:**
