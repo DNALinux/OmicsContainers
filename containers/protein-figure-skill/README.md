@@ -31,6 +31,23 @@ docker pull dnalinux/protein-figure-skill:a5208c1
 
 **Note on licensing:** PyMOL-PUB is GPL-3.0. (The skill's README says PyMOL-PUB is MIT, but the PyMOL-PUB repository and PyPI metadata both state GPL.) PyMOL open-source is BSD-3-Clause, and the skill repository itself has no LICENSE file.
 
+## Sample figures
+
+Every image below was rendered with this container from PDB entry [1AY7](https://www.rcsb.org/structure/1AY7) using the bundled templates.
+
+<table>
+<tr>
+<td align="center"><img src="img/active_site.png" width="360" alt="Active site close-up"><br><code>active_site_highlight</code> — key residues as sticks,<br>translucent cartoon environment, polar contacts</td>
+<td align="center"><img src="img/pastel_cartoon_surface.png" width="360" alt="Pastel cartoon and surface"><br><code>pastel_cartoon_surface</code> — pastel chain-coloured<br>cartoon with a milky translucent surface</td>
+<td align="center"><img src="img/goodsell_style.png" width="360" alt="Goodsell style spheres"><br><code>goodsell_style</code> — flat pastel spheres,<br>Goodsell-style illustration look</td>
+</tr>
+<tr>
+<td align="center"><img src="img/ppi_interface.png" width="360" alt="Protein-protein interface"><br><code>ppi_interface</code> — interface residues as sticks<br>over translucent interface surfaces</td>
+<td align="center"><img src="img/smoke_default.png" width="360" alt="PyMOL-PUB default structure image"><br><code>smoke_test.py</code> — PyMOL-PUB<br><code>DefaultStructureImage</code> surface + cartoon render</td>
+<td align="center"><img src="img/smoke_figure.png" width="360" alt="PyMOL-PUB Science layout figure"><br><code>smoke_test.py</code> — PyMOL-PUB <code>Figure</code><br>multi-panel Science full-width layout</td>
+</tr>
+</table>
+
 ## Building the image
 
 From the `a5208c1/` directory:
