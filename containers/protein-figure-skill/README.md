@@ -21,9 +21,13 @@ The upstream repository has no releases or tags, so the source is pinned by comm
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/protein-figure-skill/general
 
-Not yet published.
+- **`dnalinux/protein-figure-skill:a5208c1`** — protein-figure-skill at upstream commit `a5208c1`, with PyMOL 2.5.0 (conda-forge) and PyMOL-PUB 1.2. Published to Docker Hub (`linux/amd64`, digest `sha256:ca57454c9b8a971d0cbda83bb617c6edbb41c76d13a268cd28f2a341025322c9`). The full skill tree is at `/opt/protein-figure-skill/` (`SKILL.md`, `templates/`, `smoke_test.py`, `guides/`). Single-arch (`linux/amd64`), runs as `root`. Rendering is headless: PyMOL's `pymol2` API starts and ray-traces with no display using Mesa's software GL libraries, with no X server needed. The conda environment is built in a separate stage and copied into the runtime image, so the Miniconda base and caches are not shipped.
 
-- **`dnalinux/protein-figure-skill:a5208c1`** — protein-figure-skill at upstream commit `a5208c1`, with PyMOL 2.5.0 (conda-forge) and PyMOL-PUB 1.2. The full skill tree is at `/opt/protein-figure-skill/` (`SKILL.md`, `templates/`, `smoke_test.py`, `guides/`). Single-arch (`linux/amd64`), runs as `root`. Rendering is headless: PyMOL's `pymol2` API starts and ray-traces with no display using Mesa's software GL libraries, with no X server needed. The conda environment is built in a separate stage and copied into the runtime image, so the Miniconda base and caches are not shipped.
+Pull the image with:
+
+```bash
+docker pull dnalinux/protein-figure-skill:a5208c1
+```
 
 **Note on licensing:** PyMOL-PUB is GPL-3.0. (The skill's README says PyMOL-PUB is MIT, but the PyMOL-PUB repository and PyPI metadata both state GPL.) PyMOL open-source is BSD-3-Clause, and the skill repository itself has no LICENSE file.
 
@@ -44,11 +48,11 @@ The image was built and tested for `linux/amd64` on Docker Desktop (Apple Silico
 
 ```bash
 # Smoke test: prints "OK: 4 objects verified" and writes 4 PNGs
-docker run --rm -v $(pwd):/ftmp -w /ftmp protein-figure-skill:a5208c1 \
+docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/protein-figure-skill:a5208c1 \
     protein-figure smoke-test 1AY7.pdb
 
 # Recipe test: active_site_highlight.py adapted to ./1AY7.pdb writes a 1600x1600 PNG
-docker run --rm -v $(pwd):/ftmp -w /ftmp protein-figure-skill:a5208c1 \
+docker run --rm -v $(pwd):/ftmp -w /ftmp dnalinux/protein-figure-skill:a5208c1 \
     protein-figure run active_site_test.py
 ```
 
