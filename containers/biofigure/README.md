@@ -22,9 +22,13 @@ The full `biofigure/` folder is at `/opt/biofigure/` and the `biofigure` launche
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/biofigure/general
 
-Not yet published.
+- **`dnalinux/biofigure:3.9.4-src`** — BioFigure 3.9.4 at upstream tag `v3.9.4` with the R 4.6.1 / Bioconductor 3.23 portable runtime, Python venv, Arial fonts, Ghostscript and Poppler. Published to Docker Hub as a multi-arch manifest (`linux/amd64`, `linux/arm64`, digest `sha256:9305506e5d76dcd7c955ec91999f30f8c8d2cb7d41d5576039b2639168e61349`). Runs as `root`, working directory `/ftmp`; about 2 GB.
 
-- **`dnalinux/biofigure:3.9.4-src`** — BioFigure 3.9.4 at upstream tag `v3.9.4` with the R 4.6.1 / Bioconductor 3.23 portable runtime, Python venv, Arial fonts, Ghostscript and Poppler. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`, working directory `/ftmp`; about 2 GB.
+Pull the image with:
+
+```bash
+docker pull dnalinux/biofigure:3.9.4-src
+```
 
 ## Building the image
 
