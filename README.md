@@ -133,6 +133,7 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [takollama](/containers/takollama) — Local LLM integration and agentic AI application for biology (packaged with `uv`).
 * **Agent Skills:**
   * [science-api](/containers/science-api) — HTTP API clients for 32 bioinformatics databases and services, from the Google DeepMind science-skills collection.
+  * [protein-figure-skill](/containers/protein-figure-skill) — Publication-ready 3D protein structure figures with PyMOL-PUB and PyMOL 2.5.0.
 ## FAQ
 
 #### Why another biocontainer project?

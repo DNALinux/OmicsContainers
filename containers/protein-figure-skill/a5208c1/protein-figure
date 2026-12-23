@@ -1,0 +1,63 @@
+#!/bin/sh
+# Run the protein-figure-skill scripts against PyMOL 2.5.0 + PyMOL-PUB 1.2.
+#
+#   protein-figure list                 list the bundled template recipes
+#   protein-figure smoke-test PDB       run the skill's smoke test on a PDB file
+#   protein-figure run SCRIPT [ARGS]    run a template or user script
+#   protein-figure python ARGS...       run the environment's Python directly
+#
+# PyMOL's pymol2 API renders headless with Mesa software GL, so no X server
+# is needed.
+
+set -eu
+
+SKILL_DIR=/opt/protein-figure-skill
+PYTHON=/opt/miniconda3/envs/protein-figure/bin/python
+
+case "${1:-list}" in
+  list)
+    ls -1 "$SKILL_DIR/templates" | sed -n 's/\.yaml$//p' | sed 's|^|  |'
+    echo
+    echo "Run a recipe:"
+    echo "  docker run --rm -v \$(pwd):/ftmp -w /ftmp dnalinux/protein-figure-skill:a5208c1 \\"
+    echo "      protein-figure run my_figure.py"
+    echo "Smoke test:"
+    echo "  docker run --rm -v \$(pwd):/ftmp -w /ftmp dnalinux/protein-figure-skill:a5208c1 \\"
+    echo "      protein-figure smoke-test 1AY7.pdb"
+    ;;
+  smoke-test)
+    shift
+    if [ "$#" -eq 0 ]; then
+      echo "usage: protein-figure smoke-test PDB" >&2
+      exit 1
+    fi
+    pdb="$1"
+    shift
+    # molpub expects a path containing a slash and a dot; make a bare
+    # filename in the working directory absolute.
+    case "$pdb" in
+      */*) ;;
+      *) pdb="$(pwd)/$pdb" ;;
+    esac
+    exec "$PYTHON" "$SKILL_DIR/smoke_test.py" "$pdb" "$@"
+    ;;
+  run)
+    shift
+    if [ "$#" -eq 0 ]; then
+      echo "usage: protein-figure run SCRIPT [ARGS...]" >&2
+      exit 1
+    fi
+    script="$1"
+    shift
+    exec "$PYTHON" "$script" "$@"
+    ;;
+  python)
+    shift
+    exec "$PYTHON" "$@"
+    ;;
+  *)
+    echo "unknown command: $1" >&2
+    echo "usage: protein-figure [list | smoke-test PDB | run SCRIPT [ARGS...] | python ARGS...]" >&2
+    exit 1
+    ;;
+esac
