@@ -73,6 +73,7 @@ Containers are grouped by category. Each name links to its directory, which cont
 ### 5. Annotation & Functional Genomics
 * **Prokaryotic & Eukaryotic Annotation:**
   * [Bakta](/containers/bakta) — Rapid, standardized annotation of bacterial genomes, MAGs, and plasmids.
+  * [DeepGeneFinder](/containers/deepgenefinder) — Deep-learning gene prediction for prokaryotic genomes and metagenomes (GPU).
   * [Prokka](/containers/prokka) — Rapid prokaryotic genome annotation.
   * [funannotate](/containers/funannotate) — Eukaryotic genome prediction, annotation, and comparison pipeline.
   * [EvidentialGene](/containers/evidentialgene) — Evidence-directed gene construction pipeline.
