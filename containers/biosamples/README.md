@@ -30,8 +30,8 @@ Docker Hub repository: https://hub.docker.com/r/dnalinux/biosamples
 - **`dnalinux/biosamples:2.0.0-src`** — published multi-arch image (`linux/amd64`,
   `linux/arm64`, digest `sha256:b0b648049a28a2a9192d31ee14e3cac6adbbb5dba6a6e8a8dfe83f971078e81d`).
   Built from the `v2.0.0` release source with Python 3.12 on `python:3.12-slim-trixie`;
-  runs as the unprivileged user `biosamples`, exposes port `8000`. The earlier
-  `dnalinux/biosamples:latest` tag is the pre-refactor image.
+  runs as the unprivileged user `biosamples`, exposes port `8000`.
+  `dnalinux/biosamples:latest` points to the same multi-arch image.
 
 Pull the image with:
 
