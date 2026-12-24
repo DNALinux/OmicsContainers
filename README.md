@@ -135,6 +135,7 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [science-api](/containers/science-api) — HTTP API clients for 32 bioinformatics databases and services, from the Google DeepMind science-skills collection.
   * [protein-figure-skill](/containers/protein-figure-skill) — Publication-ready 3D protein structure figures with PyMOL-PUB and PyMOL 2.5.0.
   * [biofigure](/containers/biofigure) — Scientific figure design skill for coding assistants, with editable R/Python code for biological and multi-omics data.
+  * [biosamples](/containers/biosamples) — Reference corpus, format detector/validator, MCP server, web app and Claude skill for 106 bioinformatics file formats.
 ## FAQ
 
 #### Why another biocontainer project?
