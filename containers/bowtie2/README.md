@@ -12,7 +12,8 @@ Please cite: Langmead B, Salzberg S. *Fast gapped-read alignment with Bowtie 2*.
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bowtie2/general
 
-- **`dnalinux/bowtie2:latest`** — currently points to `2.5.4`
+- **`dnalinux/bowtie2:latest`** — currently points to `2.5.5`
+- **`dnalinux/bowtie2:2.5.5`** — Bowtie 2 **2.5.5**, installed from the bioconda `bowtie2` package with `conda install` on top of `continuumio/miniconda3`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.
 - **`dnalinux/bowtie2:2.5.4`** — Bowtie 2 **2.5.4**, installed from the bioconda `bowtie2` package with `conda install` on top of `continuumio/miniconda3`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.
 
 ## Building the image
@@ -20,16 +21,16 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bowtie2
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 2.5.4
-docker build -t bowtie2:2.5.4 .
+cd 2.5.5
+docker build -t bowtie2:2.5.5 .
 ```
 
-The version is passed to the conda solver through the `software_version` build argument, which defaults to `2.5.4`.
+The version is passed to the conda solver through the `software_version` build argument, which defaults to `2.5.5`.
 
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/bowtie2:2.5.4 bowtie2 --version
+docker run -it --rm dnalinux/bowtie2:2.5.5 bowtie2 --version
 ```
 
 The image's `CMD` is `/bin/sh`, so the binary name has to be given explicitly.
