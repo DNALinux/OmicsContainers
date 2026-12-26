@@ -1,0 +1,26 @@
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - bokeh>=3.1.0
+  - cachey=0.2.1
+  - cytoolz>=0.12
+  - dask=2026.11.0
+  - distributed=2026.11.0
+  - h5py
+  - jq=1.6
+  - jupyter-server-proxy
+  - lz4>=4.3.2
+  - msgpack-python
+  - numpy>=1.26.0
+  - pandas>=2.2
+  - psutil>=5.7.2
+  - python-blosc
+  - s3fs
+  - scipy>=1.9.1
+  - streamz
+  - tblib>=1.6.0
+  - zarr
+  - pip:
+    - cloudpickle==3.0.0
