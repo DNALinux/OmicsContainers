@@ -10,7 +10,8 @@ This directory contains Dockerfiles for **bcftools**, a program for variant call
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bcftools/general
 
-- **`dnalinux/bcftools:latest`** — currently points to `1.23.1`
+- **`dnalinux/bcftools:latest`** — currently points to `1.25`
+- **`dnalinux/bcftools:1.25`** — bcftools 1.25 built from the upstream source tarball on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/bcftools:1.23.1`** — bcftools 1.23.1 built from the upstream source tarball on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/bcftools:1.21`** — bcftools 1.21 built from the upstream source tarball on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/bcftools:1.20`** — bcftools 1.20 installed from the Debian package (`bcftools=1.20-2` on amd64, `1.20-2+b1` on arm64) on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
@@ -20,8 +21,8 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bcftool
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 1.23.1
-docker build -t bcftools:1.23.1 .
+cd 1.25
+docker build -t bcftools:1.25 .
 ```
 
 ## Smoke test
@@ -29,8 +30,8 @@ docker build -t bcftools:1.23.1 .
 Every image sets `ENTRYPOINT ["bcftools"]`, so the first argument after the image name is passed to `bcftools`:
 
 ```bash
-docker run -it --rm dnalinux/bcftools:1.23.1 --version
-docker run -it --rm dnalinux/bcftools:1.23.1 --help
+docker run -it --rm dnalinux/bcftools:1.25 --version
+docker run -it --rm dnalinux/bcftools:1.25 --help
 ```
 
 ## License
