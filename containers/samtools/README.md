@@ -20,8 +20,8 @@ Samtools is developed by the SAMtools/HTSlib team and is used together with tool
 Pre-built images are published to Docker Hub:
 
 - **`dnalinux/samtools:latest`** — currently points to `1.25-src`
-- **`dnalinux/samtools:1.25-src`** — Samtools 1.25 built from source on Debian sid slim
-- **`dnalinux/samtools:1.25-src`** — Samtools 1.24 built from source on Debian sid slim
+- **`dnalinux/samtools:1.25-src`** — Samtools 1.25 built from source on Debian trixie slim
+- **`dnalinux/samtools:1.24-src`** — Samtools 1.24 built from source on Debian sid slim
 - **`dnalinux/samtools:1.23-sc`** — Samtools 1.23 built from source on Debian sid slim
 - **`dnalinux/samtools:1.22.1-1+b1-deb`** — Samtools 1.22.1 installed from Debian packages
 - **`dnalinux/samtools:1.20-3-deb`** — Samtools 1.20 installed from Debian packages

@@ -1,7 +1,7 @@
-FROM debian:sid-slim
+FROM debian:trixie-slim
 LABEL    software="samtools" \
     maintainer="Sebastian Bassi <sebastian@toyoko.io>" \
-    base_image="biocontainers/biocontainers:vdebian-buster-backports_cv1" \
+    base_image="debian:trixie-slim" \
     container="samtools" \
     about.summary="processing sequence alignments in SAM, BAM and CRAM formats" \
     about.home="http://www.htslib.org/" \
@@ -17,7 +17,7 @@ LABEL    software="samtools" \
 USER root
 ENV DEBIAN_FRONTEND noninteractive
 
-RUN apt update && apt install -y autoconf wget bzip2 automake make gcc perl zlib1g-dev libbz2-dev liblzma-dev libcurl4-gnutls-dev libssl-dev libncurses5-dev libdeflate-dev && apt-get clean && apt-get purge && rm -rf /var/lib/apt/lists/* /tmp/*
+RUN apt update && apt install -y autoconf wget bzip2 automake make gcc perl zlib1g-dev libbz2-dev liblzma-dev libcurl4-gnutls-dev libssl-dev libncurses-dev libdeflate-dev && apt-get clean && apt-get purge && rm -rf /var/lib/apt/lists/* /tmp/*
 
 RUN wget https://github.com/samtools/samtools/releases/download/1.25/samtools-1.25.tar.bz2
 RUN tar -xjf samtools-1.25.tar.bz2
