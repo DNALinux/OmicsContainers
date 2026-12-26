@@ -19,7 +19,9 @@ Samtools is developed by the SAMtools/HTSlib team and is used together with tool
 
 Pre-built images are published to Docker Hub:
 
-- **`dnalinux/samtools:1.24-src`** — Samtools 1.24 built from source on Debian sid slim
+- **`dnalinux/samtools:latest`** — currently points to `1.25-src`
+- **`dnalinux/samtools:1.25-src`** — Samtools 1.25 built from source on Debian sid slim
+- **`dnalinux/samtools:1.25-src`** — Samtools 1.24 built from source on Debian sid slim
 - **`dnalinux/samtools:1.23-sc`** — Samtools 1.23 built from source on Debian sid slim
 - **`dnalinux/samtools:1.22.1-1+b1-deb`** — Samtools 1.22.1 installed from Debian packages
 - **`dnalinux/samtools:1.20-3-deb`** — Samtools 1.20 installed from Debian packages
@@ -32,32 +34,32 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/samtool
 Pull the latest source-built image:
 
 ```bash
-docker pull dnalinux/samtools:1.24-src
+docker pull dnalinux/samtools:1.25-src
 ```
 
-The `1.24-src` image uses `ENTRYPOINT ["samtools"]`, so the first argument after the image name is the samtools command.
+The `1.25-src` image uses `ENTRYPOINT ["samtools"]`, so the first argument after the image name is the samtools command.
 
 Convert SAM to sorted, indexed BAM:
 
 ```bash
-docker run -v $(pwd):/data dnalinux/samtools:1.24-src \
+docker run -v $(pwd):/data dnalinux/samtools:1.25-src \
     sort -o /data/aligned.bam /data/aligned.sam
 
-docker run -v $(pwd):/data dnalinux/samtools:1.24-src \
+docker run -v $(pwd):/data dnalinux/samtools:1.25-src \
     index /data/aligned.bam
 ```
 
 View a specific region:
 
 ```bash
-docker run -v $(pwd):/data dnalinux/samtools:1.24-src \
+docker run -v $(pwd):/data dnalinux/samtools:1.25-src \
     view /data/aligned.bam chr1:1000000-2000000
 ```
 
 Get basic statistics:
 
 ```bash
-docker run -v $(pwd):/data dnalinux/samtools:1.24-src \
+docker run -v $(pwd):/data dnalinux/samtools:1.25-src \
     flagstat /data/aligned.bam
 ```
 
@@ -75,8 +77,8 @@ The image is already published on Docker Hub; pull the tag you need from the rep
 To build the source-based image locally:
 
 ```bash
-cd 1.24-src
-docker build -t samtools:1.24-src .
+cd 1.25-src
+docker build -t samtools:1.25-src .
 ```
 
 ## License
