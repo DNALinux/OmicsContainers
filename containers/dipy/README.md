@@ -12,15 +12,16 @@ It is a library rather than a command-line program: the image installs it into a
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/dipy/general
 
-- **`dnalinux/dipy:latest`** — currently points to `1.10.0`
+- **`dnalinux/dipy:latest`** — currently points to `1.12.1`
+- **`dnalinux/dipy:1.12.1`** — DIPY **1.12.1** installed with pip into a virtual environment at `/dipy` on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`. Built from the `1.12.1` directory.
 - **`dnalinux/dipy:1.10.0`** — DIPY **1.10** installed with pip into a virtual environment at `/dipy` on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`. Built from the `1.10` directory.
 
 The install differs per architecture, because the Dockerfile branches on the BuildKit `TARGETARCH` argument:
 
 | Architecture | Install command |
 |---|---|
-| `amd64` | `pip install dipy[all]==1.10 fury` |
-| `arm64` | `pip install dipy==1.10` |
+| `amd64` | `pip install dipy[all]==1.12.1 fury` |
+| `arm64` | `pip install dipy==1.12.1` |
 
 The build exits with an error for any other `TARGETARCH`.
 
@@ -31,16 +32,16 @@ The image is already published on Docker Hub; pull the tag you need from the rep
 The Dockerfile branches on `TARGETARCH`, so the build needs BuildKit (the default in current Docker) or Buildx:
 
 ```bash
-cd 1.10
-docker build -t dipy:1.10.0 .
+cd 1.12.1
+docker build -t dipy:1.12.1 .
 ```
 
 To build and push both architectures at once with Buildx:
 
 ```bash
-cd 1.10
+cd 1.12.1
 docker buildx build --platform linux/amd64,linux/arm64 \
-    -t dnalinux/dipy:1.10.0 --push .
+    -t dnalinux/dipy:1.12.1 --push .
 ```
 
 ## Smoke test
@@ -48,7 +49,7 @@ docker buildx build --platform linux/amd64,linux/arm64 \
 The Dockerfile sets no `CMD` or `ENTRYPOINT`; DIPY is reached through the virtual environment's interpreter:
 
 ```bash
-docker run -it --rm dnalinux/dipy:1.10.0 /dipy/bin/python -c "import dipy; print(dipy.__version__)"
+docker run -it --rm dnalinux/dipy:1.12.1 /dipy/bin/python -c "import dipy; print(dipy.__version__)"
 ```
 
 ## License
