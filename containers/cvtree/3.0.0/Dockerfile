@@ -17,7 +17,7 @@ WORKDIR /root
 COPY ./cvtree /root/cvtree/cvtree
 COPY ./kit /root/cvtree/kit
 COPY ./CMakeLists.txt /root/cvtree/
-RUN mkdir cvtree/build/ && cd cvtree/build/ && cmake .. && make 
+RUN mkdir cvtree/build/ && cd cvtree/build/ && cmake -DCMAKE_POLICY_VERSION_MINIMUM=3.5 .. && make 
 
 ## Stage for run cvtree 
 FROM alpine AS run
