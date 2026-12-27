@@ -13,7 +13,8 @@ This directory contains Dockerfiles for **SPAdes**, a genome assembler for singl
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/spades/general
 
-- **`dnalinux/spades:latest`** — points to `4.2.0-src`
+- **`dnalinux/spades:latest`** — currently points to `4.3.0-src`
+- **`dnalinux/spades:4.3.0-src`** — SPAdes 4.3.0 compiled from the release tarball with CMake on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/spades:4.2.0-src`** — SPAdes 4.2.0 compiled from the release tarball with CMake on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/spades:4.0.0`** — SPAdes 4.0.0 compiled from the release tarball with CMake on `python:3.10.14-slim-bullseye`. Multi-arch (`linux/amd64`, `linux/arm64`).
 
@@ -22,16 +23,16 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/spades/
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 4.2.0-src
-docker build -t spades:4.2.0-src .
+cd 4.3.0-src
+docker build -t spades:4.3.0-src .
 ```
 
-Both Dockerfiles configure the build with `-DSPADES_USE_NCBISDK=ON -DSPADES_ENABLE_PROJECTS=all`. The `4.2.0-src` image additionally installs OpenMPI, Python 3 and `python3-dev`.
+Both Dockerfiles configure the build with `-DSPADES_USE_NCBISDK=ON -DSPADES_ENABLE_PROJECTS=all`. The `4.3.0-src` and `4.2.0-src` images additionally install OpenMPI, Python 3 and `python3-dev`.
 
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/spades:4.2.0-src spades.py --version
+docker run -it --rm dnalinux/spades:4.3.0-src spades.py --version
 ```
 
 ## License
