@@ -12,7 +12,8 @@ Every Dockerfile in this directory builds PEAR from source — `./configure && m
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/pear/general
 
-- **`dnalinux/pear:latest`** — recommended; currently points to `0.9.6-src-gz`
+- **`dnalinux/pear:latest`** — recommended; currently points to `0.9.11-conda`
+- **`dnalinux/pear:0.9.11-conda`** — PEAR **0.9.11** installed from the bioconda `pear=0.9.11` package on `condaforge/miniforge3:latest`, providing `pear` and `pearRM` on `PATH`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/pear:0.9.6-src-gz`** — PEAR 0.9.6 built on `ubuntu:16.04` from `pear_0.9.6_src_all.tar.gz` (Galaxy depot). Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/pear:0.9.6-src`** — the same PEAR 0.9.6 source and build, without the compression libraries. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/pear:0.9.2`** — PEAR 0.9.2 built on `ubuntu:16.04` from `PEAR-master.zip`, downloaded from `https://github.com/hisplan/docker-PEAR`. Multi-arch (`linux/amd64`, `linux/arm64`).
@@ -28,8 +29,8 @@ How the four directories map to those tags:
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 0.9.6-src-gz
-docker build -t pear:0.9.6-src-gz .
+cd 0.9.11-conda
+docker build -t pear:0.9.11-conda .
 ```
 
 ## Smoke test
@@ -37,7 +38,7 @@ docker build -t pear:0.9.6-src-gz .
 `pear -h` prints the version banner followed by the help screen:
 
 ```bash
-docker run -it --rm dnalinux/pear:0.9.6-src-gz pear -h
+docker run -it --rm dnalinux/pear:0.9.11-conda pear -h
 ```
 
 ## License
