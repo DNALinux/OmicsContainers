@@ -12,7 +12,8 @@ This directory contains Dockerfiles for **GATK**, the Broad Institute's toolkit 
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/gatk/general
 
-- **`dnalinux/gatk:latest`** — recommended; currently points to `4.6.1.0`
+- **`dnalinux/gatk:latest`** — recommended; currently points to `4.7.0.0`
+- **`dnalinux/gatk:4.7.0.0`** — GATK 4.7.0.0 installed from the upstream `gatk-4.7.0.0.zip` release archive on `debian:trixie-slim` with `default-jre-headless` (Java 21) and `python3` (with a `python` symlink for the launcher). Multi-arch (`linux/amd64`, `linux/arm64`). The optional GATK Python conda environment (`gatkcondaenv.yml`) is not installed.
 - **`dnalinux/gatk:4.6.1.0`** — GATK 4.6.1.0 installed from bioconda (`gatk4=4.6.1.0`) with Miniconda on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/gatk:4.5.0.0`** — GATK 4.5.0.0 installed from bioconda (`gatk4=4.5.0.0`) with Miniconda on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 
@@ -25,17 +26,17 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/gatk/ge
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 4.6.1.0
-docker build -t gatk:4.6.1.0 .
+cd 4.7.0.0
+docker build -t gatk:4.7.0.0 .
 ```
 
-Both conda Dockerfiles take the version as a build argument (`software_version`), and download the Miniconda installer matching the build machine's architecture (`x86_64` or `aarch64`); any other architecture aborts the build.
+The 4.5.0.0 and 4.6.1.0 conda Dockerfiles take the version as a build argument (`software_version`), and download the Miniconda installer matching the build machine's architecture (`x86_64` or `aarch64`); any other architecture aborts the build. The 4.7.0.0 Dockerfile takes `software_version` and installs the upstream release zip.
 
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/gatk:4.6.1.0 gatk --version
-docker run -it --rm dnalinux/gatk:4.6.1.0 gatk --help
+docker run -it --rm dnalinux/gatk:4.7.0.0 gatk --version
+docker run -it --rm dnalinux/gatk:4.7.0.0 gatk --help
 ```
 
 ## License
