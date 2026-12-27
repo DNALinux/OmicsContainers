@@ -12,7 +12,8 @@ Upstream repository: https://github.com/Gabaldonlab/redundans
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/redundans/general
 
-- **`dnalinux/redundans:latest`** — points to `2.0`
+- **`dnalinux/redundans:latest`** — points to `2.01`
+- **`dnalinux/redundans:2.01`** — Redundans **2.01** installed from the bioconda `redundans=2.01` package on `condaforge/miniforge3:latest`, with the pipeline dependencies (minimap2, miniasm, gfastats, meryl, bwa, snap-aligner, R packages, Python packages) from conda. `linux/amd64` only.
 - **`dnalinux/redundans:2.0`** — Redundans 2.0 compiled from the Gabaldonlab repository on `python:3.9.1`. `linux/amd64` only.
 
 ## Building the image
@@ -20,16 +21,14 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/redunda
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 2.0
-docker build -t redundans:2.0 .
+cd 2.01
+docker build -t redundans:2.01 .
 ```
-
-The build also compiles R 4.1.0 from source and installs the R packages `ggplot2`, `scales` and `argparse`, so it takes considerably longer than a typical image build.
 
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/redundans:2.0 bash -c 'cd /root/src/redundans && ./redundans.py -h'
+docker run -it --rm dnalinux/redundans:2.01 redundans.py --version
 ```
 
 ## License
