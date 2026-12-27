@@ -12,11 +12,14 @@ Citation: Palmer, J.M., Stajich, J.E. (2020). *Funannotate v1.8.1: Eukaryotic ge
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/funannotate/general
 
-- **`dnalinux/funannotate:latest`** — funannotate installed from source into a conda environment that is packed into a Debian image; `linux/amd64` only. This is the only tag in the repository, and it corresponds to the `Dockerfile` in this directory.
+- **`dnalinux/funannotate:latest`** — currently points to `1.9.1-src`
+- **`dnalinux/funannotate:1.9.1-src`** — funannotate **1.9.1** installed from the upstream `funannotate-1.9.1.tar.gz` GitHub release (SHA256 pinned) into a self-contained conda environment built from the v1.9.1 `environment.yml`, packaged into a `debian:trixie-slim` runtime; `linux/amd64` only. Includes the upstream v1.9.1 Trinity, EVidenceModeler, PASA and table2asn build scripts and the GeneMark archive. Built from `1.9.1-src/`.
+- The previous unversioned `latest` image was built from the legacy root `Dockerfile` (funannotate from the upstream repository master, old conda-pack environment on `debian:buster`).
 
-## The two Dockerfiles here
+## Dockerfiles
 
-- **`Dockerfile`** — a two-stage build. A `condaforge/mambaforge` stage creates the `funannotate` environment from bioconda, installs funannotate itself with `pip install git+https://github.com/nextgenusfs/funannotate.git`, and packs the environment with `conda-pack`. The runtime stage, on `debian:buster`, unpacks it into `/venv`, adds the Debian `snap`, `augustus`, `augustus-data`, `locales`, `libgl1` and `procps` packages, and unpacks the `gmes.tar.gz` archive kept in this directory (GeneMark-ES), setting `GENEMARK_PATH=/root/gmes`. Because funannotate is installed from the repository rather than a release, its exact version depends on when the image was built.
+- **`1.9.1-src/Dockerfile`** — the current release build. The build stage creates a `/venv` conda environment from the v1.9.1 `environment.yml` (copied into `1.9.1-src/`), fetches the `funannotate-1.9.1.tar.gz` GitHub release with SHA256 verification, installs it with `pip --no-deps`, and runs the upstream v1.9.1 install scripts for bowtie2, Trinity, EVidenceModeler, PASA and table2asn. The runtime stage uses `debian:trixie-slim`, copies `/venv` to the same path, installs the runtime libraries, adds the bundled `gmes.tar.gz` GeneMark archive and sets the funannotate environment variables.
+- **`Dockerfile`** — legacy unversioned build from the upstream repository `master` using `condaforge/mambaforge`, `conda-pack` and `debian:buster`. Its runtime has old pinned dependencies and its exact funannotate version depended on when the image was built.
 - **`Dockerfile2`** — a database layer built on the upstream `nextgenusfs/funannotate-slim` image. Its only build step is `funannotate setup -i all --wget -b dikarya microsporidia embryophyta metazoa arthropoda vertebrata protists tetrapoda`, which downloads the annotation datasets into `/opt/databases` (the `FUNANNOTATE_DB` path set by `Dockerfile`).
 
 Docker Hub also holds separate repositories for images that bundle those datasets — `dnalinux/funannotate-dikarya`, `dnalinux/funannotate-gmes`, `dnalinux/funannotate-dikarya-gmes` and `dnalinux/funannotate-gmes-ascomycota`. Each has a single `latest` tag (`linux/amd64` only) and there is no Dockerfile for them in this repository.
@@ -26,8 +29,8 @@ Docker Hub also holds separate repositories for images that bundle those dataset
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd funannotate
-docker build -t funannotate:latest .
+cd 1.9.1-src
+docker build -t funannotate:1.9.1-src .
 ```
 
 The database layer has no published tag. It is built explicitly, as `Dockerfile` is the default build file, and tagged locally:
@@ -40,9 +43,9 @@ docker build -f Dockerfile2 -t funannotate-db:local .
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/funannotate:latest funannotate --version
+docker run -it --rm dnalinux/funannotate:1.9.1-src funannotate --version
 ```
 
 ## License
 
-funannotate is released under the BSD 2-Clause license (upstream repository `LICENSE`).
+funannotate is released under the BSD 2-Clause license (upstream repository `LICENSE.md`). The `1.9.1-src` Dockerfile records `about.license="BSD-2-Clause"`.

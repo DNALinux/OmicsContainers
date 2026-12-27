@@ -31,7 +31,7 @@ eggnog-mapper	3.0.1-src	Functional annotation of sequences using eggNOG ortholog
 evidential-gene	23jul15	Evidence-directed gene construction pipeline	Public Domain
 fastp	1.4.0-conda	Ultra-fast FASTQ preprocessor for QC, filtering, and adapter trimming	MIT
 fastqc	0.13.0	Quality control checks for high-throughput sequencing data	GPL-3.0-or-later
-funannotate	latest	Eukaryotic genome prediction, annotation, and comparison pipeline	BSD-2-Clause
+funannotate	1.9.1-src	Eukaryotic genome prediction, annotation, and comparison pipeline	BSD-2-Clause
 gatk	4.7.0.0	Variant discovery and genotyping framework	Apache-2.0
 gfatools	final-gt	Manipulate GFA/rGFA assembly and pangenome graphs	MIT
 hifiasm	0.25.0	Haplotype-resolved de novo assembler for PacBio HiFi reads	MIT
