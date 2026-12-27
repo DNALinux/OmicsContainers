@@ -14,7 +14,8 @@ datasets download genome taxon "Escherichia coli" --filename /ftmp/ecoli_dataset
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/ncbi-datasets/general
 
-- **`dnalinux/ncbi-datasets:latest`** — recommended; currently points to `18.18.0`
+- **`dnalinux/ncbi-datasets:latest`** — recommended; currently points to `18.44.1`
+- **`dnalinux/ncbi-datasets:18.44.1`** — the `datasets` 18.44.1 executable downloaded from the NCBI FTP server at build time on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 - **`dnalinux/ncbi-datasets:18.18.0`** — the `datasets` 18.18.0 executable downloaded from the NCBI FTP server at build time on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 
 ## Building the image
@@ -22,8 +23,8 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/ncbi-da
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd datasets/18.18.0
-docker build -t ncbi-datasets:18.18.0 .
+cd datasets/18.44.1
+docker build -t ncbi-datasets:18.44.1 .
 ```
 
 The Dockerfile picks the pre-compiled binary with `uname -m`: `linux-amd64` on x86_64 and `linux-arm64` on aarch64 (a 32-bit `linux-arm` build is also handled, for armv7l and armv6l).
@@ -31,7 +32,7 @@ The Dockerfile picks the pre-compiled binary with `uname -m`: `linux-amd64` on x
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/ncbi-datasets:18.18.0 /datasets --version
+docker run -it --rm dnalinux/ncbi-datasets:18.44.1 /datasets --version
 ```
 
 The `datasets` executable is downloaded into `/`, so it has to be called by its full path.
