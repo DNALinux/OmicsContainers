@@ -10,6 +10,7 @@ LABEL maintainer="Avani Bhojwani <avani.bhojwani@gmail.com>"
 LABEL about.summary="EvidentialGene is a genome informatics project for Evidence Directed Gene Construction for Eukaryotes"
 LABEL about.home="http://arthropods.eugenes.org/EvidentialGene/evigene/"
 LABEL about.documentation="http://arthropods.eugenes.org/EvidentialGene/evigene/docs/"
+LABEL about.license="Public Domain"
 LABEL about.license_file="http://arthropods.eugenes.org/about/about-EvidentialGene/"
 LABEL about.tags="Genomics, Transcriptomics"
 

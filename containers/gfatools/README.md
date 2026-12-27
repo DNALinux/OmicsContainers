@@ -37,4 +37,4 @@ Run with no arguments, gfatools prints its command list and exits.
 
 ## License
 
-Neither the Dockerfile nor the upstream repository (https://github.com/lh3/gfatools) states a license — the repository ships no license file — so no license can be given here.
+gfatools is released under the MIT license (according to its Bioconda package metadata). The Dockerfile records `about.license="MIT"`.

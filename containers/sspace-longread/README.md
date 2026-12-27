@@ -36,4 +36,4 @@ The script calls `blasr` for its alignment step, but BLASR is not installed in t
 
 ## License
 
-Neither the Dockerfile nor the bundled script declares a license.
+SSPACE-LongRead is free for academic use only. The Dockerfile records `about.license="Free for academic use only"`.

@@ -1,0 +1,82 @@
+name	latest_version	description	license
+3d-dna	201008.1	Hi-C-based scaffolding and chromosome-length assembly	MIT
+allhic	0.9.14	Hi-C scaffolding of contigs	BSD-3-Clause
+antismash	8.0.4	Detection and analysis of secondary metabolite gene clusters	AGPL-3.0-or-later
+anvio	9	Analysis and visualization platform for metagenomics and pangenomics	GPL-3.0
+bakta	1.12.2-conda	Rapid, standardized annotation of bacterial genomes, MAGs, and plasmids	GPL-3.0
+bcftools	1.25	Variant calling and VCF/BCF file manipulation	MIT/Expat or GPL-3.0
+bedGraphToBigWig	2.10-bin	Convert bedGraph tracks to bigWig format	MIT
+bedtools	2.31.1-dfsg-2-deb	Suite of utilities for feature manipulation and overlap analysis	MIT
+biocontainers	debian-buster-backports	Base image for BioDocker/BioContainers distributions	Apache-2.0
+biofigure	3.9.4-src	Scientific figure design skill for coding assistants, with editable R/Python code for biological and multi-omics data	MIT
+biopython	1.89-pip	Python library for computational biology	Biopython License Agreement
+biosamples	2.0.0-src	Reference corpus, format detector/validator, MCP server, web app and Claude skill for 106 bioinformatics file formats	MIT
+blast2	2.17.0-bin	Sequence similarity search tools from the NCBI BLAST+ suite	Public Domain
+blaze	2.6.0	Barcode identification from long reads for single-cell gene expression	GPL-3.0
+bowtie2	2.5.5	Ultrafast read aligner for short reads	GPL-3.0
+bwa	0.7.19-src	Burrows-Wheeler Aligner for mapping short DNA reads to a reference genome	MIT
+bwa-mem2	2.3-src	A sequence aligner for mapping sequencing reads against a reference genome, and is the next generation of the BWA-MEM algorithm	MIT
+cadd-scripts-with-envs	1.7.3	Snakemake pipeline with prebuilt CADD environments for scoring deleteriousness of human SNVs and indels	Custom License
+cellpose	4.3	Generalist algorithm for cell and nucleus segmentation	BSD-3-Clause
+checkm2	1.1.0-conda	Assessment of genome bin quality using machine learning	GPL-3.0
+clustalo	1.2.4-8-deb	Multiple sequence alignment program for protein sequences	GPL-3.0
+cvtree	3.0.0	Composition-vector-based phylogenetic tree construction	MIT
+dask	2026.11.0-py11-ol9	Library for parallel computing in Python	BSD-3-Clause
+deepgenefinder	0.2.4	Deep-learning gene prediction for prokaryotic genomes and metagenomes (GPU)	GPL-3.0-or-later
+diamond-aligner	2.2.9	Accelerated BLAST-compatible local aligner for protein and translated DNA searches	GPL-3.0
+diann	2.0	Processing data-independent acquisition (DIA) proteomics data	CC-BY-NC-4.0
+dipy	1.12.1	Computational anatomy and diffusion MRI analysis	BSD-3-Clause
+DNMTools	1.5.1-src	Analyze DNA methylation from WGBS, RRBS and Nanopore sequencing data	GPL-3.0
+eggnog-mapper	3.0.1-src	Functional annotation of sequences using eggNOG orthology assignments	AGPL-3.0-only
+evidential-gene	23jul15	Evidence-directed gene construction pipeline	Public Domain
+fastp	1.4.0-conda	Ultra-fast FASTQ preprocessor for QC, filtering, and adapter trimming	MIT
+fastqc	0.13.0	Quality control checks for high-throughput sequencing data	GPL-3.0-or-later
+funannotate	latest	Eukaryotic genome prediction, annotation, and comparison pipeline	BSD-2-Clause
+gatk	4.7.0.0	Variant discovery and genotyping framework	Apache-2.0
+gfatools	final-gt	Manipulate GFA/rGFA assembly and pangenome graphs	MIT
+hifiasm	0.25.0	Haplotype-resolved de novo assembler for PacBio HiFi reads	MIT
+hmmer	3.4dfsg-2-deb	Profile hidden Markov models for protein analysis	GPL-3.0
+interpro	5.78-109.0	Scan protein sequences against InterPro member databases to identify domains and functional sites	Apache-2.0
+jbrowse	cli-4.3.1	Command-line interface for the JBrowse 2 genome browser (CLI only)	Apache-2.0
+jbrowse2	cli-4.3.1	Next-generation genome browser CLI	Apache-2.0
+jellyfish	2.3.1-4	Fast, memory-efficient k-mer counting	BSD-3-Clause or GPL-3.0
+kofamscan	1.3.0	KEGG Orthology-based gene function annotation via HMMs	MIT
+LOSAT	0.2.0-bin	Fast Rust reimplementation of NCBI BLAST+ local search and database tools	MIT
+lr_gapcloser	2018.9.4	Close gaps in assemblies using long reads	GPL-3.0
+megahit	1.2.10-src	Ultra-fast, memory-efficient assembler for metagenomes and single genomes	GPL-3.0
+metal	2011-03-25	Meta-analysis of large-scale GWAS studies	GPL-3.0
+minimap2	2.31-src	Versatile aligner for genomic and spliced nucleotide sequences	MIT
+mitohifi	3.2.3	Assemble mitochondrial genomes from PacBio HiFi reads	MIT
+modkit	0.6.4-src	Summarize and analyze modified bases in Oxford Nanopore BAM files	Oxford Nanopore Technologies Public License v1.0
+muscle	5.3	High-throughput multiple sequence aligner	Public Domain
+nanocaller	3.6.2	Call SNPs and indels from long-read data	MIT
+NCBI-Datasets	18.44.1	Download genome sequences, annotations, and metadata from NCBI	Public Domain
+ncbi-tools-bin	6.1.20170106	Legacy NCBI text-based command-line utilities and libraries	Public Domain
+openms	3.6.0	Tools and C++ libraries for MS/MS data analysis	BSD-3-Clause
+orthofinder	3.2-conda	Infer orthogroups, gene trees, and rooted species trees	GPL-3.0
+paperjev	1.0-src	Retrieve PubMed papers, summarize PDF themes with local LLMs, and filter by relevance	GPL-3.0
+pear	0.9.11-conda	Memory-efficient paired-end read merger	CC-BY-NC-SA-3.0
+phylip	3.698-src	Package of programs for inferring phylogenies	BSD-2-Clause
+pilon	1.24-3-deb	Automated assembly improvement and variant detection	GPL-2.0
+primer3	2.6.1	Design PCR primers and flanking oligonucleotides	GPL-2.0-or-later
+prokka	1.15.6	Rapid prokaryotic genome annotation	GPL-3.0
+protein-figure-skill	a5208c1	Publication-ready 3D protein structure figures with PyMOL-PUB and PyMOL 2.5.0	GPL-3.0
+pyBigWig	0.3.30-pip	Python library for reading and writing bigWig files	MIT
+pyDOCK	0.9.0-pip	Molecular docking and virtual screening with UCSF DOCK 3.8 in Python	BSD-3-Clause
+Python	3.15.3	Free-threaded Python builds (GIL-disabled)	PSL
+quast	5.3.0	Evaluate genome assemblies by computing quality metrics	GPL-2.0
+redundans	2.01	Scaffolding and reduction of heterozygous assemblies	GPL-3.0-or-later
+repeatmasker	4.2.4	Screen DNA sequences for repeats and low-complexity regions	OSL-2.1
+rsat	2026.10.08	Regulatory sequence analysis tools (motif discovery, TF binding)	AGPL-3.0-only
+samtools	1.25-src	Process SAM, BAM, and CRAM alignment files	MIT/Expat
+science-api	1.4.0	HTTP API clients for 32 bioinformatics databases and services, from the Google DeepMind science-skills collection	Apache-2.0
+scrnaseq_r_workflow	1.0.0	R environment for single-cell RNA-seq integration and clustering	Apache-2.0
+single-cell-rna-qc	1.0.0	Python QC pipeline for single-cell RNA-seq data using scanpy/scverse best practices	Apache-2.0
+spades	4.3.0-src	Genome assembler for isolate and single-cell datasets	GPL-2.0-or-later
+spindle	0.2.0-src	Rust and WebAssembly genome browser, served as a local web application	Apache-2.0
+sra-toolkit	3.4.1-bin	Download and convert sequencing data from the NCBI Sequence Read Archive	Public Domain
+sspace-longread	1-1	Long-read scaffolder for pre-assembled contigs	Free for academic use only
+tabix	1.25-src	Generic indexer for TAB-delimited genomic position files	GPL-3.0
+takollama	0.1-uv	Local LLM integration and agentic AI application for biology (packaged with uv)	GPL-3.0
+trimmomatic	0.39	Flexible read trimming for Illumina NGS data	GPL-3.0-or-later
+via-align	0.3.1-conda	Fast search and alignment of protein structures	Apache-2.0

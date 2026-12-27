@@ -3,12 +3,8 @@ FROM debian:bookworm-slim
 ###################################### METADATA ##############################
 LABEL base_image="debian:bookworm-slim" \
   software="gfatools" \
-  software.version="final-gt"
-#  about.summary="The Genome Analysis Toolkit or GATK is a software package developed at the Broad Institute to analyze high-throughput sequencing data." \
-#  about.home="https://www.broadinstitute.org/gatk/|https://github.com/broadgsa/gatk-protected/" \
-#  about.license_file="https://github.com/broadgsa/gatk-protected/blob/master/licensing/protected_license.txt" \
-#  about.license="SPDX:BSD-3-Clause" \
-#  about.tags="Genomics" 
+  software.version="final-gt" \
+  about.license="MIT"
 ENV DEBIAN_FRONTEND=noninteractive
 ################## BEGIN INSTALLATION #######################
 USER root

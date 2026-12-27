@@ -20,7 +20,7 @@ Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/cvtree/
 - **`dnalinux/cvtree:latest`** — currently points to `3.0.0`
 - **`dnalinux/cvtree:3.0.0`** — two-stage `alpine` build from the sources in this directory. The build stage adds `g++`, `make`, `cmake`, `zlib-dev` and `boost-dev`, plus `hdf5-dev` and `nlohmann-json` from the Alpine edge community repository, and runs `cmake`/`make`; the runtime stage copies the binaries to `/usr/local/bin` and adds `libgomp`, `libstdc++`, `hdf5`, `hdf5-dev` and `nlohmann-json`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`, working directory `/root/data`.
 
-The Dockerfile's `LABEL` records only a Dockerfile `Version=0.2` and a description, with no `software.version`, so the `3.0.0` of the directory and tag name is not repeated anywhere in the image metadata.
+The runtime Dockerfile stage records `software.version="3.0.0"` and `about.license="MIT"` along with the description and version labels from the build stage.
 
 ## Building the image
 
@@ -43,4 +43,4 @@ docker run -it --rm dnalinux/cvtree:3.0.0 cvtree -h
 
 ## License
 
-The Dockerfile records no license field, and the vendored sources carry no project-wide license statement. The only license text present is the CC BY 3.0 notice in `kit/memory.h` for a third-party memory-usage snippet.
+CVTree is released under the MIT license. The runtime Dockerfile stage records `about.license="MIT"`. The only other license text present is the CC BY 3.0 notice in `kit/memory.h` for a third-party memory-usage snippet.

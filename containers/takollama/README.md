@@ -40,4 +40,4 @@ docker run -it --rm dnalinux/takollama:0.1-uv bash -c 'uv --version && ls /app/a
 
 ## License
 
-The Dockerfile declares no license.
+takollama is released under the GPL-3.0 license. The Dockerfile records `about.license="GPL-3.0"`.

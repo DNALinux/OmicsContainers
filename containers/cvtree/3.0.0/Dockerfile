@@ -21,6 +21,10 @@ RUN mkdir cvtree/build/ && cd cvtree/build/ && cmake .. && make
 
 ## Stage for run cvtree 
 FROM alpine AS run
+LABEL software="cvtree" \
+  software.version="3.0.0" \
+  about.license="MIT" \
+  maintainer="Sebastian Bassi <sebastian@toyoko.io>"
 COPY --from=dev /root/cvtree/build/bin/* /usr/local/bin/
 RUN apk --update add --no-cache libgomp libstdc++
 RUN apk --update add --no-cache hdf5 --repository=http://dl-cdn.alpinelinux.org/alpine/edge/community
