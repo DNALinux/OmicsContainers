@@ -12,7 +12,8 @@ Citation: Cheng, H., Concepcion, G.T., Feng, X., Zhang, H., Li, H. (2021) *Haplo
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/hifiasm/general
 
-- **`dnalinux/hifiasm:latest`** — recommended; currently points to `0.20.0`
+- **`dnalinux/hifiasm:latest`** — recommended; currently points to `0.25.0`
+- **`dnalinux/hifiasm:0.25.0`** — hifiasm 0.25.0 compiled from source on `debian:bookworm-slim`, with the binary moved to `/usr/local/bin`. `linux/amd64` only.
 - **`dnalinux/hifiasm:0.20.0`** — hifiasm 0.20.0 compiled from source on `debian:bookworm-slim`, with the binary moved to `/usr/local/bin`. `linux/amd64` only.
 - **`dnalinux/hifiasm:0.19.9`** — hifiasm 0.19.9 compiled from source on `debian:bookworm-slim`. `linux/amd64` only.
 
@@ -23,14 +24,14 @@ Both images download the upstream source tarball for their tag (`https://github.
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd 0.20.0
-docker build -t hifiasm:0.20.0 .
+cd 0.25.0
+docker build -t hifiasm:0.25.0 .
 ```
 
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/hifiasm:0.20.0 hifiasm -h
+docker run -it --rm dnalinux/hifiasm:0.25.0 hifiasm -h
 ```
 
 The `0.19.9` build never moves the binary out of its build directory, so it is not on `PATH` and has to be called by its full path:
@@ -41,7 +42,7 @@ docker run -it --rm dnalinux/hifiasm:0.19.9 /hifiasm-0.19.9/hifiasm -h
 
 ## Note on the Dockerfile metadata
 
-Both Dockerfiles carry a `base_image` label reading `biocontainers:latest`, but the images are built `FROM debian:bookworm-slim`. Both also set the `software` label to `hsfiasm`, which is a misspelling of hifiasm.
+The `0.19.9` and `0.20.0` Dockerfiles carry a `base_image` label reading `biocontainers:latest`, but the images are built `FROM debian:bookworm-slim`. They also set the `software` label to `hsfiasm`, which is a misspelling of hifiasm; the `0.25.0` Dockerfile fixes it to `hifiasm`.
 
 ## License
 
