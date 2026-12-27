@@ -10,26 +10,28 @@ This directory contains a Dockerfile for the **JBrowse** command-line tool.
 
 Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/jbrowse/general
 
-- **`dnalinux/jbrowse:cli-3.6.4`** — the JBrowse CLI 3.6.4, installed globally with `npm install -g @jbrowse/cli@3.6.4` on `node:trixie-slim`. `linux/amd64` only. This is the only tag in the repository, and there is no `latest`.
+- **`dnalinux/jbrowse:latest`** — currently points to `cli-4.3.1`
+- **`dnalinux/jbrowse:cli-4.3.1`** — the JBrowse CLI 4.3.1, installed globally with `npm install -g @jbrowse/cli@4.3.1` on `node:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
+- **`dnalinux/jbrowse:cli-3.6.4`** — the JBrowse CLI 3.6.4, installed globally with `npm install -g @jbrowse/cli@3.6.4` on `node:trixie-slim`. `linux/amd64` only.
 
 ## Building the image
 
 The image is already published on Docker Hub; pull the tag you need from the repository listed under **Available images**. To build it yourself instead, use any local tag you like — the `dnalinux/` prefix is only used by the project maintainers when publishing.
 
 ```bash
-cd cli/3.6.4
-docker build -t jbrowse:cli-3.6.4 .
+cd cli/4.3.1
+docker build -t jbrowse:cli-4.3.1 .
 ```
 
 ## Smoke test
 
 ```bash
-docker run -it --rm dnalinux/jbrowse:cli-3.6.4 jbrowse --version
+docker run -it --rm dnalinux/jbrowse:cli-4.3.1 jbrowse --version
 ```
 
 ## Note
 
-`dnalinux/jbrowse2` is a separate Docker Hub repository publishing the same CLI at versions 3.6.4 and 3.6.5.
+`dnalinux/jbrowse2` is a separate Docker Hub repository publishing the same CLI at versions 3.6.4, 3.6.5 and 4.3.1.
 
 ## License
 
