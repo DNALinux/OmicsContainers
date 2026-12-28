@@ -26,8 +26,8 @@ authors:
 repository-code: "https://github.com/DNALinux/OmicsContainers"
 url: "https://github.com/DNALinux/OmicsContainers"
 license: Apache-2.0
-version: v1.0.0
-date-released: "2026-12-18"
+version: v1.1.0
+date-released: "2026-12-28"
 keywords:
   - bioinformatics
   - containers
