@@ -60,6 +60,8 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [BWA](/containers/bwa) / [BWA-MEM2](/containers/bwa-mem2) — Burrows-Wheeler Aligner for short reads (standard & high-speed).
   * [Bowtie 2](/containers/bowtie-2) — Ultrafast read aligner for short reads.
   * [Minimap2](/containers/minimap2) — Versatile aligner for genomic and spliced nucleotide sequences.
+* **Alignment Filtering:**
+  * [samclip](/containers/samclip) — Filter SAM alignments for soft and hard clipped ends.
 * **Sequence Search:**
   * [BLAST+](/containers/blast) — NCBI tool for searching nucleotide and protein databases.
   * [LOSAT](/containers/LOSAT) — Fast Rust reimplementation of NCBI BLAST+ local search and database tools.

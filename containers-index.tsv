@@ -68,6 +68,7 @@ quast	5.3.0	Evaluate genome assemblies by computing quality metrics	GPL-2.0
 redundans	2.01	Scaffolding and reduction of heterozygous assemblies	GPL-3.0-or-later
 repeatmasker	4.2.4	Screen DNA sequences for repeats and low-complexity regions	OSL-2.1
 rsat	2026.10.08	Regulatory sequence analysis tools (motif discovery, TF binding)	AGPL-3.0-only
+samclip	1.0.0	Filter SAM alignments for soft and hard clipped ends	GPL-3.0-only
 samtools	1.25-src	Process SAM, BAM, and CRAM alignment files	MIT/Expat
 science-api	1.4.0	HTTP API clients for 32 bioinformatics databases and services, from the Google DeepMind science-skills collection	Apache-2.0
 scrnaseq_r_workflow	1.0.0	R environment for single-cell RNA-seq integration and clustering	Apache-2.0
