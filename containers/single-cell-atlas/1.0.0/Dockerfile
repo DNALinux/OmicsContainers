@@ -5,6 +5,8 @@
 
 FROM ubuntu:22.04
 
+ENV DEBIAN_FRONTEND=noninteractive
+
 LABEL base_image="ubuntu:22.04" \
       software="single-cell-atlas" \
       software.version="1.0.0" \
@@ -16,7 +18,7 @@ LABEL base_image="ubuntu:22.04" \
 
 # ---- System libraries --------------------------------------------------------
 # Includes dependencies for R (igraph, Seurat) and Python (scVI, Scanpy)
-RUN apt-get update && apt-get install -y --no-install-recommends \
+RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
       curl \
       wget \
       git \
@@ -40,14 +42,13 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
       && rm -rf /var/lib/apt/lists/*
 
 # ---- R Installation (following rocker-like patterns) ------------------------
-RUN apt-get update && apt-get install -y r-base=4.3.1* && rm -rf /var/lib/apt/lists/*
+RUN apt-get update && apt-get install -y r-base=4.1.2-1ubuntu2 r-base-dev=4.1.2-1ubuntu2 && rm -rf /var/lib/apt/lists/*
 
-# Use R to install core bioinformatics stack
-# Note: we install devtools to handle GitHub-based packages like CellChat
-RUN R -e "install.packages(c('devtools', 'Matrix', 'igraph', 'ggplot2'), repos='https://cloud.r-project.org/')" \
-    && R -e "devtools::install_github('satijalab/seurat')" \
-    && R -e "devtools::install_github('cole-trapnell-lab/monocle3')" \
-    && R -e "devtools::install_github('sqjin/CellChat')"
+# Use remotes instead of devtools for a lighter installation of GitHub packages
+RUN R -e "install.packages(c('remotes', 'Matrix', 'igraph', 'ggplot2'), repos='https://cloud.r-project.org/')" \
+    && R -e "remotes::install_github('satijalab/seurat')" \
+    && R -e "remotes::install_github('cole-trapnell-lab/monocle3')" \
+    && R -e "remotes::install_github('sqjin/CellChat')"
 
 # ---- Python Installation (Miniconda for isolated bio-stack) -----------------
 ENV CONDA_DIR /opt/conda
