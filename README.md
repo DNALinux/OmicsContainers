@@ -1,5 +1,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25403044.svg)](https://doi.org/10.5281/zenodo.25403044)
 
+[![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-2563eb.svg)](https://github.com/DNALinux/OmicsContainers/releases/tag/v1.0.0)
+
 ![An old rock in the desert](/imgs/omics.png) 
 
 # Omics Containers
