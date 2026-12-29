@@ -22,6 +22,9 @@ RUN apt-get update && \
     apt-get install -y --no-install-recommends \
         ca-certificates \
         default-jre-headless \
+        fontconfig \
+        fonts-dejavu-core \
+        libharfbuzz0b \
         python3 \
         unzip \
         wget && \
