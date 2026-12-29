@@ -10,7 +10,7 @@ It is a library rather than a command-line program: the image installs it into a
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/dipy/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/dipy
 
 - **`dnalinux/dipy:latest`** — currently points to `1.12.1`
 - **`dnalinux/dipy:1.12.1`** — DIPY **1.12.1** installed with pip into a virtual environment at `/dipy` on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`. Built from the `1.12.1` directory.

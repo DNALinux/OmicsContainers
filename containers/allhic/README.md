@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **AllHiC**, a pipeline for Hi-C scaffold
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/allhic/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/allhic
 
 - **`dnalinux/allhic:latest`** — currently points to `0.9.14`
 - **`dnalinux/allhic:0.9.14`** — AllHiC 0.9.14, compiled from the upstream source tarball with the Go toolchain on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

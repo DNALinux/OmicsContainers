@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **FastQC**, a quality control tool for 
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/fastqc/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/fastqc
 
 - **`dnalinux/fastqc:latest`** — currently points to `0.13.0`
 - **`dnalinux/fastqc:0.13.0`** — FastQC **0.13.0**, installed from the upstream `fastqc_v0.13.0.zip` release archive on `debian:trixie-slim` with `default-jre-headless`, `python3` (the 0.13 launcher is a Python script) and `libharfbuzz0b`, `fontconfig` and `fonts-dejavu-core` (needed by Java to draw the report graphs). Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`. Built from the `0.13.0` directory.

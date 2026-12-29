@@ -15,7 +15,7 @@ Two of them are documented by their own usage text:
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/cvtree/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/cvtree
 
 - **`dnalinux/cvtree:latest`** — currently points to `3.0.0`
 - **`dnalinux/cvtree:3.0.0`** — two-stage `alpine` build from the sources in this directory. The build stage adds `g++`, `make`, `cmake`, `zlib-dev` and `boost-dev`, plus `hdf5-dev` and `nlohmann-json` from the Alpine edge community repository, and runs `cmake`/`make`; the runtime stage copies the binaries to `/usr/local/bin` and adds `libgomp`, `libstdc++`, `hdf5`, `hdf5-dev` and `nlohmann-json`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`, working directory `/root/data`.

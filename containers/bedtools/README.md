@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **bedtools**, a suite of utilities for c
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bedtools/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bedtools
 
 - **`dnalinux/bedtools:latest`** — currently points to `2.31.1-dfsg-2-deb`
 - **`dnalinux/bedtools:2.31.1-dfsg-2-deb`** — bedtools 2.31.1 installed from the Debian package (`bedtools=2.31.1+dfsg-2`) on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

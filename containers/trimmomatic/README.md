@@ -10,7 +10,7 @@ Upstream: http://www.usadellab.org/cms/index.php?page=trimmomatic
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/trimmomatic/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/trimmomatic
 
 - **`dnalinux/trimmomatic:0.39`** — Trimmomatic **0.39+dfsg-2** installed from the Debian package `trimmomatic` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 

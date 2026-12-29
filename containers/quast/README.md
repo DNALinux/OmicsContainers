@@ -10,7 +10,7 @@ This directory contains a Dockerfile for **QUAST**, a tool that evaluates genome
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/quast/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/quast
 
 - **`dnalinux/quast:latest`** — recommended; currently points to `5.3.0`
 - **`dnalinux/quast:5.3.0`** — QUAST 5.3.0 built from the upstream source release `quast-5.3.0.tar.gz` on `debian:bookworm-slim`. `linux/amd64` only.

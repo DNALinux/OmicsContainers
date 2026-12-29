@@ -19,7 +19,7 @@ Pre-built images are published to Docker Hub:
 - **`dnalinux/bwa:0.7.18-1-deb`** — BWA 0.7.18 installed from Debian packages
 - **`dnalinux/bwa:0.7.17-7-deb`** — BWA 0.7.17 installed from Debian packages
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bwa/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bwa
 
 ## How to use
 

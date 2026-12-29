@@ -10,7 +10,7 @@ Citation: Palmer, J.M., Stajich, J.E. (2020). *Funannotate v1.8.1: Eukaryotic ge
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/funannotate/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/funannotate
 
 - **`dnalinux/funannotate:latest`** — currently points to `1.9.1-src`
 - **`dnalinux/funannotate:1.9.1-src`** — funannotate **1.9.1** installed from the upstream `funannotate-1.9.1.tar.gz` GitHub release (SHA256 pinned) into a self-contained conda environment built from the v1.9.1 `environment.yml`, packaged into a `debian:trixie-slim` runtime; `linux/amd64` only. Includes the upstream v1.9.1 Trinity, EVidenceModeler, PASA and table2asn build scripts and the GeneMark archive. Built from `1.9.1-src/`.

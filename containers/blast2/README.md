@@ -15,7 +15,7 @@ Pre-built images are published to Docker Hub:
 - **`dnalinux/blast2:2.16.0-bin`** — BLAST+ 2.16.0 binaries, multi-arch
 - **`dnalinux/blast2:2.15.0-bin`** — BLAST+ 2.15.0 binaries, multi-arch
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/blast2/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/blast2
 
 ## Note on older `-mix` directories
 

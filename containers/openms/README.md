@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **OpenMS**, a C++ library and collection
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/openms/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/openms
 
 - **`dnalinux/openms:latest`** — currently points to `3.6.0`
 - **`dnalinux/openms:3.6.0`** — OpenMS **3.6.0** installed from the bioconda `openms=3.6.0` package with conda on `condaforge/miniforge3:latest`. Multi-arch (`linux/amd64`, `linux/arm64`).

@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **samclip**, a tool that filters SAM al
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/samclip/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/samclip
 
 - **`dnalinux/samclip:latest`** — currently points to `1.0.0`
 - **`dnalinux/samclip:1.0.0`** — samclip **1.0.0**, downloaded from the upstream `v1.0.0` tag and checksum-verified on `debian:trixie-slim` with `perl`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, working directory `/home/dnalinux`. Built from the `1.0.0` directory.

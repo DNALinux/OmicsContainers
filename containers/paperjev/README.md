@@ -10,7 +10,7 @@ The image is the web app: a FastAPI backend serving the built React frontend on 
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/jevpapers/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/jevpapers
 
 - **`dnalinux/jevpapers:latest`** — recommended; currently points to `1.0-src`
 - **`dnalinux/jevpapers:1.0-src`** — PaperJev **1.0** built from the `v1.0` source archive (SHA-256 pinned in the Dockerfile). The frontend is built with Node 22 and the backend runs on `python:3.10-slim-bookworm` with its dependencies installed from `uv.lock`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, exposes port `8000`.

@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **BLAZE**, a tool for barcode identifica
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/blaze/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/blaze
 
 - **`dnalinux/blaze:2.6.0`** — BLAZE **2.6.0** (upstream tag `v2.6.0`) installed with `pip` from the `blaze2==2.6.0` package on `python:3.10-slim-trixie`. Multi-arch (`linux/amd64`, `linux/arm64`).
 

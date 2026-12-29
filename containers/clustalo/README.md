@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **Clustal Omega**, a tool for making acc
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/clustalo/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/clustalo
 
 - **`dnalinux/clustalo:latest`** — currently points to `1.2.4-8-deb`
 - **`dnalinux/clustalo:1.2.4-8-deb`** — Clustal Omega **1.2.4**, installed from the Debian package `clustalo=1.2.4-8` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`. Built from the `1.2.4-deb` directory.

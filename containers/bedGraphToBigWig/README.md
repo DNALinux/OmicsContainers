@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **bedGraphToBigWig**, a UCSC utility tha
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bedgraphtobigwig/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bedgraphtobigwig
 
 - **`dnalinux/bedgraphtobigwig:latest`** — currently points to `2.10-bin`
 - **`dnalinux/bedgraphtobigwig:2.10-bin`** — the pre-compiled UCSC 2.10 binary for the build platform (`linux.x86_64` or `linux.aarch64`, both stored locally in `2.10-bin/`), placed in `/usr/local/bin` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

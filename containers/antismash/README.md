@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **antiSMASH**, the antibiotics and Secon
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/antismash/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/antismash
 
 - **`dnalinux/antismash:latest`** — currently points to `8.0.4`
 - **`dnalinux/antismash:8.0.4`** — antiSMASH 8.0.4 installed with `pip` from the upstream GitHub source on `python:3.11-slim-bookworm`. Multi-arch (`linux/amd64`, `linux/arm64`).

@@ -19,7 +19,7 @@ The upstream repository has no releases or tags, so the source is pinned by comm
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/protein-figure-skill/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/protein-figure-skill
 
 - **`dnalinux/protein-figure-skill:a5208c1`** — protein-figure-skill at upstream commit `a5208c1`, with PyMOL 2.5.0 (conda-forge) and PyMOL-PUB 1.2. Published to Docker Hub (`linux/amd64`, digest `sha256:ca57454c9b8a971d0cbda83bb617c6edbb41c76d13a268cd28f2a341025322c9`). The full skill tree is at `/opt/protein-figure-skill/` (`SKILL.md`, `templates/`, `smoke_test.py`, `guides/`). Single-arch (`linux/amd64`), runs as `root`. Rendering is headless: PyMOL's `pymol2` API starts and ray-traces with no display using Mesa's software GL libraries, with no X server needed. The conda environment is built in a separate stage and copied into the runtime image, so the Miniconda base and caches are not shipped.
 

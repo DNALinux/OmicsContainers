@@ -21,7 +21,7 @@ The other 8 upstream skills are deliberately left out, because they need a diffe
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/science-api/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/science-api
 
 - **`dnalinux/science-api:1.4.0`** — the current image, described below, built from `debian:trixie-slim` with Python 3.13 in a virtual environment at `/opt/science/venv`. The scripts of the 32 API skills are installed at `/skills/<skill_name>/scripts/`, with their `references/` directories alongside. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.
 - **`dnalinux/science-api:1.0.0`** — the earlier image, with the same contents but the upstream scripts downloaded at build time rather than vendored. Kept for reproducibility of earlier work.

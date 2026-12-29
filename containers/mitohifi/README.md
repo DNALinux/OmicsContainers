@@ -11,8 +11,8 @@ This directory contains Dockerfiles for **MitoHiFi**, a Python pipeline for asse
 ## Available images
 
 Docker Hub repositories:
-- https://hub.docker.com/repository/docker/dnalinux/mitohifi-base/general
-- https://hub.docker.com/repository/docker/dnalinux/mitohifi-code/general
+- https://hub.docker.com/r/dnalinux/mitohifi-base
+- https://hub.docker.com/r/dnalinux/mitohifi-code
 
 Base image — `dnalinux/mitohifi-base`:
 

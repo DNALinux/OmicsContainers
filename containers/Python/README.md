@@ -14,7 +14,7 @@ The regular CPython 3.15 build still has the GIL. The 3.15 image here uses the f
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/pythonnogil/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/pythonnogil
 
 - **`dnalinux/pythonnogil:latest`** — recommended; currently points to `3.15.3`
 - **`dnalinux/pythonnogil:3.15.3`** — free-threaded CPython **3.15.3** (standalone release `20261215`) on `debian:trixie-slim`, with `PYTHON_GIL=0` so the GIL is disabled by default. Multi-arch (`linux/amd64`, `linux/arm64`); the Dockerfile fails the build on any other architecture.

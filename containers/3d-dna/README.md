@@ -10,7 +10,7 @@ Citation: Dudchenko, O., Batra, S.S., Omer, A.D., Nyquist, S.K., Hoeger, M., Dur
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/3ddna/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/3ddna
 
 - **`dnalinux/3ddna:latest`** — currently points to `201008.1`
 - **`dnalinux/3ddna:201008.1`** — 3D-DNA release `201008` plus the `201008.1` security-only update, built on `debian:trixie-slim` from the upstream source tarball. `linux/amd64` only.

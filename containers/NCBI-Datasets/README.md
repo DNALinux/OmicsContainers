@@ -12,7 +12,7 @@ datasets download genome taxon "Escherichia coli" --filename /ftmp/ecoli_dataset
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/ncbi-datasets/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/ncbi-datasets
 
 - **`dnalinux/ncbi-datasets:latest`** — recommended; currently points to `18.44.1`
 - **`dnalinux/ncbi-datasets:18.44.1`** — the `datasets` 18.44.1 executable downloaded from the NCBI FTP server at build time on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

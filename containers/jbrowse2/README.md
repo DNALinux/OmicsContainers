@@ -8,7 +8,7 @@ This directory contains Dockerfiles for the **JBrowse 2** command-line tool.
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/jbrowse2/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/jbrowse2
 
 - **`dnalinux/jbrowse2:latest`** — currently points to `cli-4.3.1`
 - **`dnalinux/jbrowse2:cli-4.3.1`** — the JBrowse CLI 4.3.1, installed globally with `npm install -g @jbrowse/cli@4.3.1` on `node:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

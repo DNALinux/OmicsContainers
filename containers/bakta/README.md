@@ -17,7 +17,7 @@ Citation: Schwengers O., Jelonek L., Dieckmann M. A., Beyvers S., Blom J., Goesm
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bakta/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bakta
 
 - **`dnalinux/bakta:1.12.2-conda`** — Bakta **1.12.2** installed from bioconda into its own mamba environment on `debian:trixie-slim`. Multi-arch: `linux/amd64` and `linux/arm64`.
 

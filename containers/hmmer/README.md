@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **HMMER**, a suite of programs for biol
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/hmmer/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/hmmer
 
 - **`dnalinux/hmmer:latest`** — recommended; currently points to `3.4dfsg-2-deb`
 - **`dnalinux/hmmer:3.4dfsg-2-deb`** — HMMER 3.4, installed from the Debian package `hmmer=3.4+dfsg-2` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

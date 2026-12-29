@@ -15,7 +15,7 @@ The two versions use **incompatible databases**: v3 requires eggNOG 7 data, v2 r
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/eggnog-mapper/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/eggnog-mapper
 
 - **`dnalinux/eggnog-mapper:latest`** — currently points to `3.0.1-src`
 - **`dnalinux/eggnog-mapper:3.0.1-src`** — eggNOG-mapper **3.0.1** (first stable v3 release, eggNOG 7) installed from the upstream v3.0.1 source tarball into a Python 3.12 virtual environment on `python:3.12-slim-trixie`, with the Cython extensions compiled. DIAMOND, HMMER, MMseqs2, Prodigal and the Easel `esl-reformat` helper are available on `PATH`; the first four come from Debian (DIAMOND, HMMER 3.4, MMseqs2, Prodigal), `esl-reformat` is built from the HMMER 3.4 Easel sources. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.

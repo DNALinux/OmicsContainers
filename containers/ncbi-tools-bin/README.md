@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **ncbi-tools-bin**, Debian's package of
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/ncbi-tools-bin/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/ncbi-tools-bin
 
 - **`dnalinux/ncbi-tools-bin:6.1.20170106`** — Debian package version `6.1.20170106+dfsg2-6` installed on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).
 

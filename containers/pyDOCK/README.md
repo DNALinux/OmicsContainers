@@ -10,7 +10,7 @@ The Python distribution is named `ucsf-dock` on PyPI and provides the `pydock` c
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/pydock/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/pydock
 
 - **`dnalinux/pydock:latest`** — currently points to `0.9.0-pip`
 - **`dnalinux/pydock:0.9.0-pip`** — pyDOCK (`ucsf-dock`) **0.9.0** installed with `pip` into a virtual environment at `/pyDOCK` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, working directory `/home/dnalinux`, and puts `pydock` on `PATH`.

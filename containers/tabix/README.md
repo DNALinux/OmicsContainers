@@ -10,7 +10,7 @@ Upstream documentation: https://www.htslib.org/doc/tabix.html
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/tabix/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/tabix
 
 - **`dnalinux/tabix:latest`** — currently points to `1.25-src`
 - **`dnalinux/tabix:1.25-src`** — Tabix / HTSlib **1.25** (`tabix`, `bgzip`, `htsfile`, `tabix` and the other htslib tools) compiled from the upstream `htslib-1.25.tar.bz2` release on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

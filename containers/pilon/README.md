@@ -11,7 +11,7 @@ This directory contains a Dockerfile for **Pilon**, an automated genome assembly
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/pilon/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/pilon
 
 - **`dnalinux/pilon:latest`** — recommended; currently points to `1.24-3-deb`
 - **`dnalinux/pilon:1.24-3-deb`** — the Debian package `pilon=1.24-3` (upstream Pilon 1.24) installed on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

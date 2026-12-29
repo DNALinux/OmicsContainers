@@ -10,7 +10,7 @@ This directory contains Dockerfiles for **GATK**, the Broad Institute's toolkit 
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/gatk/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/gatk
 
 - **`dnalinux/gatk:latest`** — recommended; currently points to `4.7.0.0`
 - **`dnalinux/gatk:4.7.0.0`** — GATK 4.7.0.0 installed from the upstream `gatk-4.7.0.0.zip` release archive on `debian:trixie-slim` with `default-jre-headless` (Java 21) and `python3` (with a `python` symlink for the launcher). Multi-arch (`linux/amd64`, `linux/arm64`). The optional GATK Python conda environment (`gatkcondaenv.yml`) is not installed.

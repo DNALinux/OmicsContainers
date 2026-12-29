@@ -12,7 +12,7 @@ This directory contains Dockerfiles for **OrthoFinder**, a tool for accurate inf
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/orthofinder/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/orthofinder
 
 - **`dnalinux/orthofinder:latest`** — recommended; currently points to `3.2-conda`
 - **`dnalinux/orthofinder:3.2-conda`** — OrthoFinder **3.2** installed from bioconda into its own mamba environment on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`.

@@ -12,7 +12,7 @@ KofamScan requires the **KOfam database**, which is not included in the image.
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/kofamscan/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/kofamscan
 
 - **`dnalinux/kofamscan:latest`** — currently points to `1.3.0`
 - **`dnalinux/kofamscan:1.3.0`** — KofamScan 1.3.0 built from the `takaram/kofam_scan` v1.3.0 source release on `debian:trixie-slim`, with `ruby`, `hmmer` and `parallel` from Debian. Multi-arch (`linux/amd64`, `linux/arm64`).

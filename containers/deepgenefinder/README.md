@@ -18,7 +18,7 @@ is developed by the Burstein lab.
   `nvcr.io/nvidia/tensorrt:25.01-py3`. `linux/amd64` only; requires an NVIDIA
   GPU and the NVIDIA Container Toolkit at both build and run time.
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/deepgenefinder
+Docker Hub repository: https://hub.docker.com/r/dnalinux/deepgenefinder
 
 ## Getting the models
 

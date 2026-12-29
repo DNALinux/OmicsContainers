@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **BWA-MEM2**, the next generation of th
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bwa-mem2/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bwa-mem2
 
 - **`dnalinux/bwa-mem2:2.3-src`** — BWA-MEM2 **2.3**, built from source. The `Source_code_including_submodules.zip` archive of the v2.3 GitHub release is compiled with `make` in a `debian:trixie-slim` builder stage, and the resulting binaries are copied into a clean `debian:trixie-slim` runtime stage. `linux/amd64` only. The image sets `ENTRYPOINT ["bwa-mem2"]` and `WORKDIR /data`.
 

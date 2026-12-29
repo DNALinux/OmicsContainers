@@ -10,7 +10,7 @@ This directory contains a Dockerfile for **LR_Gapcloser**, a tool that closes ga
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/lr_gapcloser/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/lr_gapcloser
 
 - **`dnalinux/lr_gapcloser:latest`** — currently points to `2018.9.4`
 - **`dnalinux/lr_gapcloser:2018.9.4`** — LR_Gapcloser cloned from its GitHub repository at build time on `debian:sid`, with `bioperl` and `libperl4-corelibs-perl` from Debian. Multi-arch (`linux/amd64`, `linux/arm64`).

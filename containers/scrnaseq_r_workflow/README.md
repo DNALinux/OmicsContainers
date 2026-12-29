@@ -32,28 +32,28 @@ The workflow reproduces the analysis described in the project PDF specification:
 
 Pre-built image is published to Docker Hub:
 
-- **`dnalinux/scrnaseq-r-workflow:1.0.0`**
+- **`dnalinux/scrnaseq_r_workflow:1.0.0`**
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/scrnaseq-r-workflow/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/scrnaseq_r_workflow
 
 ## How to use
 
 Pull the image:
 
 ```bash
-docker pull dnalinux/scrnaseq-r-workflow:1.0.0
+docker pull dnalinux/scrnaseq_r_workflow:1.0.0
 ```
 
 Run an interactive R session:
 
 ```bash
-docker run -it -v $(pwd):/data dnalinux/scrnaseq-r-workflow:1.0.0
+docker run -it -v $(pwd):/data dnalinux/scrnaseq_r_workflow:1.0.0
 ```
 
 Run a script from your local directory:
 
 ```bash
-docker run -v $(pwd):/data dnalinux/scrnaseq-r-workflow:1.0.0 \
+docker run -v $(pwd):/data dnalinux/scrnaseq_r_workflow:1.0.0 \
     Rscript /data/my_workflow.R
 ```
 

@@ -11,7 +11,7 @@ This directory contains Dockerfiles for **PHYLIP**, a package of programs for in
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/phylip/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/phylip
 
 - **`dnalinux/phylip:latest`** — recommended; currently points to `3.698-src`
 - **`dnalinux/phylip:3.698-src`** — PHYLIP **3.698** compiled from the upstream `phylip-3.698.zip` source archive on `debian:trixie-slim`, with a `phylip` wrapper in `/usr/local/bin`. Multi-arch (`linux/amd64`, `linux/arm64`).

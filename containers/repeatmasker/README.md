@@ -14,7 +14,7 @@ Upstream: https://www.repeatmasker.org/
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/repeatmasker/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/repeatmasker
 
 - **`dnalinux/repeatmasker:latest`** — currently points to `4.2.4`
 - **`dnalinux/repeatmasker:4.2.4`** — RepeatMasker **4.2.4** with TRF 4.09.1 and RMBlast 2.14.1+ on `python:3.10.14-slim-bookworm`. `linux/amd64` only.

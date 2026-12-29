@@ -14,7 +14,7 @@ This container packages the QC workflow from the Anthropic knowledge-work-plugin
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/single-cell-rna-qc/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/single-cell-rna-qc
 
 - **`dnalinux/single-cell-rna-qc:latest`** — currently points to `1.0.0`
 - **`dnalinux/single-cell-rna-qc:1.0.0`** — scanpy-based QC pipeline. Multi-arch (`linux/amd64`, `linux/arm64`).

@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **gfatools**, a toolkit for manipulatin
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/gfatools/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/gfatools
 
 - **`dnalinux/gfatools:latest`** — recommended; currently points to `final-gt`
 - **`dnalinux/gfatools:final-gt`** — gfatools built from source at the upstream tag `final-gt` on `debian:bookworm-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

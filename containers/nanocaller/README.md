@@ -10,7 +10,7 @@ This directory contains Dockerfiles for **NanoCaller**, a variant calling tool f
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/nanocaller/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/nanocaller
 
 - **`dnalinux/nanocaller:latest`** — currently points to `3.6.2`
 - **`dnalinux/nanocaller:3.6.2`** — NanoCaller 3.6.2, installed into a conda environment created from the NanoCaller `environment.yml` on `continuumio/miniconda3`. `linux/amd64` only.

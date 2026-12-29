@@ -10,7 +10,7 @@ Upstream: https://github.com/ncbi/sra-tools
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/sra-toolkit/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/sra-toolkit
 
 - **`dnalinux/sra-toolkit:latest`** — points to `3.4.1-bin`
 - **`dnalinux/sra-toolkit:3.4.1-bin`** — SRA Toolkit **3.4.1** from NCBI's pre-compiled `sratoolkit.3.4.1-ubuntu64` tarball, unpacked under `/opt/sratoolkit` and added to `PATH`, on `debian:trixie-slim`. `linux/amd64` only.

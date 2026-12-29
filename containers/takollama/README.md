@@ -15,7 +15,7 @@ Source of the application tarball: https://github.com/DNALinux/ai
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/takollama/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/takollama
 
 - **`dnalinux/takollama:0.1-uv`** — the image described above. `linux/amd64` only.
 

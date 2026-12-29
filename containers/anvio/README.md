@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **anvi'o**, an analysis and visualizatio
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/anvio/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/anvio
 
 - **`dnalinux/anvio:9`** — anvi'o 9 installed with `pip` into a Miniconda environment (`anvio-9`, Python 3.10) on `debian:trixie-slim`. `linux/amd64` only. There is no `latest` tag.
 - **`dnalinux/anvio:7.1`** — anvi'o 7.1 installed with `pip` into a Miniconda environment (`anvio-71py37`, Python 3.7) on `debian:bookworm-slim`. `linux/amd64` only. There is no `latest` tag.

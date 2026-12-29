@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **DIAMOND**, a sequence aligner for prot
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/diamond/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/diamond
 
 - **`dnalinux/diamond:latest`** — currently points to `2.2.9`
 - **`dnalinux/diamond:2.2.9`** — DIAMOND **2.2.9**, installed by unpacking the pre-compiled `diamond-linux64.tar.gz` (amd64) or `diamond-linux-arm64.tar.gz` (arm64) release archive from GitHub into `/usr/local/bin` on `debian:sid-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`. Built from the `2.2.9-bin` directory.

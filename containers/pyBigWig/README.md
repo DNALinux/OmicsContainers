@@ -14,7 +14,7 @@ The images are already published to Docker Hub, so in most cases you can simply 
 docker pull dnalinux/pybigwig:0.3.30-pip
 ```
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/pybigwig/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/pybigwig
 
 - **`dnalinux/pybigwig:latest`** — currently points to `0.3.30-pip`
 - **`dnalinux/pybigwig:0.3.30-pip`** — pyBigWig 0.3.30 installed with `pip` into a virtual environment at `/pyBigWig` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

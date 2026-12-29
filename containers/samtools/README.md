@@ -27,7 +27,7 @@ Pre-built images are published to Docker Hub:
 - **`dnalinux/samtools:1.20-3-deb`** — Samtools 1.20 installed from Debian packages
 - **`dnalinux/samtools:1.20`** — Samtools 1.20 installed via Miniconda/Bioconda
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/samtools/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/samtools
 
 ## How to use
 

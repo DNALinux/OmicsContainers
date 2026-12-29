@@ -10,7 +10,7 @@ Please cite: Langmead B, Salzberg S. *Fast gapped-read alignment with Bowtie 2*.
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bowtie2/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bowtie2
 
 - **`dnalinux/bowtie2:latest`** — currently points to `2.5.5`
 - **`dnalinux/bowtie2:2.5.5`** — Bowtie 2 **2.5.5**, installed from the bioconda `bowtie2` package with `conda install` on top of `continuumio/miniconda3`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as `root`.

@@ -10,7 +10,7 @@ Citation: Cheng, H., Concepcion, G.T., Feng, X., Zhang, H., Li, H. (2021) *Haplo
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/hifiasm/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/hifiasm
 
 - **`dnalinux/hifiasm:latest`** — recommended; currently points to `0.25.0`
 - **`dnalinux/hifiasm:0.25.0`** — hifiasm 0.25.0 compiled from source on `debian:bookworm-slim`, with the binary moved to `/usr/local/bin`. `linux/amd64` only.

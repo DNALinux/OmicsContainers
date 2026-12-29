@@ -12,7 +12,7 @@ Spindle is developed by Google. It is not an official Google product.
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/spindle/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/spindle
 
 - **`dnalinux/spindle:latest`** — recommended; currently points to `0.2.0-src`
 - **`dnalinux/spindle:0.2.0-src`** — Spindle **0.2.0** built from the `v0.2.0` source archive (SHA-256 pinned in the Dockerfile). Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, exposes port `8080`.

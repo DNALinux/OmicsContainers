@@ -11,7 +11,7 @@ This directory contains a Dockerfile for **MEGAHIT**, an ultra-fast and memory-e
 
 ## Available image
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/megahit/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/megahit
 
 - **`dnalinux/megahit:latest`** — currently points to `1.2.10-src`
 - **`dnalinux/megahit:1.2.10-src`** — MEGAHIT **1.2.10** built from the upstream 1.2.10 release tarball on `debian:trixie-slim` with a multi-stage build to keep the compiler out of the final image. MEGAHIT 1.2.10 includes the non-x86_64 build support and Python 3 driver script, so it builds natively for both `linux/amd64` and `linux/arm64`. Runs as `root`.

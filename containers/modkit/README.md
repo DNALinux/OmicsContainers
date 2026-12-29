@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **modkit**, a toolkit for working with 
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/modkit/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/modkit
 
 - **`dnalinux/modkit:latest`** — currently points to `0.6.4-src`
 - **`dnalinux/modkit:0.6.4-src`** — modkit 0.6.4 compiled with `cargo` from the v0.6.4 source tarball in a build stage on `rust:1.90-slim-trixie`, with the binary placed in `/usr/local/bin` on `debian:trixie-slim`. The Rust version matches the upstream `rust-toolchain.toml`. Multi-arch (`linux/amd64`, `linux/arm64`).

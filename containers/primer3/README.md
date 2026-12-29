@@ -10,7 +10,7 @@ This directory contains a Dockerfile for **Primer3**, the standard tool for desi
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/primer3/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/primer3
 
 - **`dnalinux/primer3:latest`** — recommended; currently points to `2.6.1`
 - **`dnalinux/primer3:2.6.1`** — Primer3 2.6.1, installed from the Debian packages `primer3` and `primer3-examples` on `debian:bookworm`. Multi-arch (`linux/amd64`, `linux/arm64`).

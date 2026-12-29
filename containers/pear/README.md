@@ -10,7 +10,7 @@ Every Dockerfile in this directory builds PEAR from source — `./configure && m
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/pear/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/pear
 
 - **`dnalinux/pear:latest`** — recommended; currently points to `0.9.11-conda`
 - **`dnalinux/pear:0.9.11-conda`** — PEAR **0.9.11** installed from the bioconda `pear=0.9.11` package on `condaforge/miniforge3:latest`, providing `pear` and `pearRM` on `PATH`. Multi-arch (`linux/amd64`, `linux/arm64`).

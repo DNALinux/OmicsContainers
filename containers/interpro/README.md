@@ -8,7 +8,7 @@ This directory contains a Dockerfile for **InterProScan**, the protein sequence 
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/interproscan/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/interproscan
 
 - **`dnalinux/interproscan:latest`** — currently points to `5.78-109.0`
 - **`dnalinux/interproscan:5.78-109.0`** — InterProScan 5.78-109.0, the "core" distribution downloaded from the EBI FTP at build time, on `ubuntu:20.04`. `linux/amd64` only.

@@ -8,7 +8,7 @@ This directory contains Dockerfiles for **bcftools**, a program for variant call
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/bcftools/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/bcftools
 
 - **`dnalinux/bcftools:latest`** — currently points to `1.25`
 - **`dnalinux/bcftools:1.25`** — bcftools 1.25 built from the upstream source tarball on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

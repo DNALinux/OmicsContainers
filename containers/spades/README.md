@@ -11,7 +11,7 @@ This directory contains Dockerfiles for **SPAdes**, a genome assembler for singl
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/spades/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/spades
 
 - **`dnalinux/spades:latest`** — currently points to `4.3.0-src`
 - **`dnalinux/spades:4.3.0-src`** — SPAdes 4.3.0 compiled from the release tarball with CMake on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

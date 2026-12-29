@@ -10,7 +10,7 @@ This directory contains a Dockerfile for **METAL**, a program for the meta-analy
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/metal/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/metal
 
 - **`dnalinux/metal:latest`** — currently points to `2011-03-25`
 - **`dnalinux/metal:2011-03-25`** — METAL 2011-03-25, compiled with `make` from the `generic-metal-2011-03-25` source tarball distributed by the University of Michigan on `debian:bullseye-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

@@ -10,7 +10,7 @@ Upstream repository: https://github.com/Gabaldonlab/redundans
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/redundans/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/redundans
 
 - **`dnalinux/redundans:latest`** — points to `2.01`
 - **`dnalinux/redundans:2.01`** — Redundans **2.01** installed from the bioconda `redundans=2.01` package on `condaforge/miniforge3:latest`, with the pipeline dependencies (minimap2, miniasm, gfastats, meryl, bwa, snap-aligner, R packages, Python packages) from conda. `linux/amd64` only.

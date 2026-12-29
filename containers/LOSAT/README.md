@@ -10,7 +10,7 @@ LOSAT reads databases in NCBI BLAST+ formats 4 and 5, reads `.gz`, `.bz2`, and `
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/losat/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/losat
 
 - **`dnalinux/losat:latest`** — currently points to `0.2.0-bin`
 - **`dnalinux/losat:0.2.0-bin`** — LOSAT **0.2.0** from the upstream Linux release archive (`LOSAT-0.2.0-x86_64-unknown-linux-gnu.tar.gz` or `LOSAT-0.2.0-aarch64-unknown-linux-gnu.tar.gz`, SHA256 verified) on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`), runs as the unprivileged user `dnalinux`, working directory `/home/dnalinux`, with `losat` on `PATH` and NCBI-compatible shims installed in `/usr/local/bin`.

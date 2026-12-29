@@ -10,7 +10,7 @@ This directory contains a Dockerfile for **MUSCLE**, a multiple alignment progra
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/muscle/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/muscle
 
 - **`dnalinux/muscle:latest`** — currently points to `5.3`
 - **`dnalinux/muscle:5.3`** — MUSCLE **5.3** installed from the bioconda `muscle=5.3` package into `/usr/local/bin/muscle` on `debian:trixie-slim` (the upstream arm64 release binary asserts `sizeof(void *) == 4` because of a missing `__aarch64__` check). Multi-arch (`linux/amd64`, `linux/arm64`).

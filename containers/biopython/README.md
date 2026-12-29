@@ -14,7 +14,7 @@ The images are already published to Docker Hub, so in most cases you can simply 
 docker pull dnalinux/biopython:1.89-pip
 ```
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/biopython/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/biopython
 
 - **`dnalinux/biopython:latest`** — currently points to `1.89-pip`
 - **`dnalinux/biopython:1.89-pip`** — Biopython 1.89 installed with `pip` into a virtual environment at `/biopython` on `debian:trixie-slim`. Multi-arch (`linux/amd64`, `linux/arm64`).

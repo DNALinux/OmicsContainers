@@ -10,7 +10,7 @@ The script is installed from the copy kept in this directory; it declares no sep
 
 ## Available images
 
-Docker Hub repository: https://hub.docker.com/repository/docker/dnalinux/sspace_longread/general
+Docker Hub repository: https://hub.docker.com/r/dnalinux/sspace_longread
 
 - **`dnalinux/sspace_longread:latest`** — points to `1-1`
 - **`dnalinux/sspace_longread:1-1`** — `debian:sid` with `libperl4-corelibs-perl` (needed by the script's `getopts.pl`) and `SSPACE-LongRead.pl` copied into the image. Multi-arch (`linux/amd64`, `linux/arm64`).
