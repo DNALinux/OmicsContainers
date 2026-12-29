@@ -6,7 +6,7 @@
 
 # Omics Containers
 
-This is a curated collection of containers for bioinformatics, developed as part of the [DNALinux](https://dnalinux.com/) project. It is based on the [BioContainers project](https://github.com/BioContainers/containers). All containers are hosted at [Docker Hub](https://hub.docker.com/repositories/dnalinux).
+This is a curated collection of containers for bioinformatics, developed as part of the [DNALinux](https://dnalinux.com/) project. It is based on the [BioContainers project](https://github.com/BioContainers/containers). All containers are hosted at [Docker Hub](https://hub.docker.com/u/dnalinux).
 
 ## Available containers
 
@@ -29,21 +29,21 @@ Containers are grouped by category. Each name links to its directory, which cont
 ### 1. Data Access & Literature
 * [NCBI Datasets](/containers/NCBI-Datasets) — Download genome sequences, annotations, and metadata from NCBI.
 * [SRA Toolkit](/containers/sra-toolkit) — Download and convert sequencing data from the NCBI Sequence Read Archive.
-* [NCBI Tools (legacy)](/containers/NCBI-Tools-legacy) — Legacy NCBI text-based utilities and libraries.
-* [PaperJev](/containers/PaperJev) — Retrieve PubMed papers, summarize PDF themes with local LLMs, and filter by relevance.
+* [NCBI Tools (legacy)](/containers/ncbi-tools-bin) — Legacy NCBI text-based utilities and libraries.
+* [PaperJev](/containers/paperjev) — Retrieve PubMed papers, summarize PDF themes with local LLMs, and filter by relevance.
 
 ### 2. Sequence Processing & Quality Control
-* [FastQC](/containers/FastQC) — Quality control checks for high-throughput sequencing data.
+* [FastQC](/containers/fastqc) — Quality control checks for high-throughput sequencing data.
 * [fastp](/containers/fastp) — Ultra-fast FASTQ preprocessor for QC, filtering, and adapter trimming.
-* [Trimmomatic](/containers/Trimmomatic) — Flexible read trimming for Illumina NGS data.
-* [PEAR](/containers/PEAR) — Memory-efficient paired-end read merger.
+* [Trimmomatic](/containers/trimmomatic) — Flexible read trimming for Illumina NGS data.
+* [PEAR](/containers/pear) — Memory-efficient paired-end read merger.
 
 ### 3. Assembly, Scaffolding & Quality
 * **Assemblers:**
   * [SPAdes](/containers/spades) — Genome assembler for isolate and single-cell datasets.
   * [MEGAHIT](/containers/megahit) — Ultra-fast, memory-efficient assembler for metagenomes and single genomes.
   * [Hifiasm](/containers/hifiasm) — Haplotype-resolved *de novo* assembler for PacBio HiFi reads.
-  * [MitoHiFi](/containers/mitoHiFi) — Assemble mitochondrial genomes from PacBio HiFi reads.
+  * [MitoHiFi](/containers/mitohifi) — Assemble mitochondrial genomes from PacBio HiFi reads.
 * **Scaffolding & Finishing:**
   * [3D-DNA](/containers/3d-dna) — Hi-C-based scaffolding and chromosome-length assembly.
   * [AllHiC](/containers/allhic) — Hi-C scaffolding of contigs.
@@ -58,20 +58,20 @@ Containers are grouped by category. Each name links to its directory, which cont
 ### 4. Alignment, Search & Variant Calling
 * **Aligners:**
   * [BWA](/containers/bwa) / [BWA-MEM2](/containers/bwa-mem2) — Burrows-Wheeler Aligner for short reads (standard & high-speed).
-  * [Bowtie 2](/containers/bowtie-2) — Ultrafast read aligner for short reads.
+  * [Bowtie 2](/containers/bowtie2) — Ultrafast read aligner for short reads.
   * [Minimap2](/containers/minimap2) — Versatile aligner for genomic and spliced nucleotide sequences.
 * **Alignment Filtering:**
   * [samclip](/containers/samclip) — Filter SAM alignments for soft and hard clipped ends.
 * **Sequence Search:**
-  * [BLAST+](/containers/blast) — NCBI tool for searching nucleotide and protein databases.
+  * [BLAST+](/containers/blast2) — NCBI tool for searching nucleotide and protein databases.
   * [LOSAT](/containers/LOSAT) — Fast Rust reimplementation of NCBI BLAST+ local search and database tools.
-  * [DIAMOND](/containers/diamond) — Accelerated BLAST-compatible sequence aligner.
+  * [DIAMOND](/containers/diamond-aligner) — Accelerated BLAST-compatible sequence aligner.
   * [HMMER](/containers/hmmer) — Profile hidden Markov models for protein analysis.
 * **Variant Analysis:**
   * [GATK](/containers/gatk) — Variant discovery and genotyping framework.
   * [bcftools](/containers/bcftools) — Variant calling and VCF/BCF file manipulation.
   * [NanoCaller](/containers/nanocaller) — Call SNPs and indels from long-read data.
-  * [CADD](/containers/cadd) — Score deleteriousness of human SNVs and indels.
+  * [CADD](/containers/cadd-scripts-with-envs) — Score deleteriousness of human SNVs and indels.
   * [METAL](/containers/metal) — Meta-analysis of large-scale GWAS studies.
 
 ### 5. Annotation & Functional Genomics
@@ -80,17 +80,17 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [DeepGeneFinder](/containers/deepgenefinder) — Deep-learning gene prediction for prokaryotic genomes and metagenomes (GPU).
   * [Prokka](/containers/prokka) — Rapid prokaryotic genome annotation.
   * [funannotate](/containers/funannotate) — Eukaryotic genome prediction, annotation, and comparison pipeline.
-  * [EvidentialGene](/containers/evidentialgene) — Evidence-directed gene construction pipeline.
+  * [EvidentialGene](/containers/evidential-gene) — Evidence-directed gene construction pipeline.
 * **Functional & Specialized Annotation:**
   * [antiSMASH](/containers/antismash) — Detection and analysis of secondary metabolite gene clusters.
-  * [InterProScan](/containers/interproscan) — Scan protein sequences against InterPro databases.
+  * [InterProScan](/containers/interpro) — Scan protein sequences against InterPro databases.
   * [KofamScan](/containers/kofamscan) — KEGG Orthology-based gene function annotation via HMMs.
   * [eggNOG-mapper](/containers/eggnog-mapper) — Functional annotation of sequences using eggNOG orthology assignments.
   * [RepeatMasker](/containers/repeatmasker) — Screen DNA sequences for repeats and low-complexity regions.
 
 ### 6. Comparative Genomics & Phylogenetics
 * [OrthoFinder](/containers/orthofinder) — Infer orthogroups, gene trees, and rooted species trees.
-* [Clustal Omega](/containers/clustal-omega) — Accurate multiple sequence alignment of protein sequences.
+* [Clustal Omega](/containers/clustalo) — Accurate multiple sequence alignment of protein sequences.
 * [MUSCLE](/containers/muscle) — High-throughput multiple sequence aligner.
 * [PHYLIP](/containers/phylip) — Package of programs for inferring phylogenies.
 * [CVTree](/containers/cvtree) — Composition-vector-based phylogenetic tree construction.
@@ -109,27 +109,27 @@ Containers are grouped by category. Each name links to its directory, which cont
   * [modkit](/containers/modkit) — Summarize and analyze modified bases in Oxford Nanopore BAM files.
 * **Proteomics & Mass Spectrometry:**
   * [OpenMS](/containers/openms) — Tools and C++ libraries for MS/MS data analysis.
-  * [DIA-NN](/containers/dia-nn) — Processing data-independent acquisition (DIA) proteomics data.
+  * [DIA-NN](/containers/diann) — Processing data-independent acquisition (DIA) proteomics data.
 * **Structural Biology:**
   * [pyDOCK](/containers/pyDOCK) — Molecular docking and virtual screening with UCSF DOCK 3.8 in Python.
   * [via-align](/containers/via-align) — Fast search and alignment of protein structures.
 * **Imaging & Browsers:**
   * [Cellpose](/containers/cellpose) — Generalist algorithm for cell and nucleus segmentation.
   * [DIPY](/containers/dipy) — Computational anatomy and diffusion MRI analysis.
-  * [JBrowse 2](/containers/jbrowse-2) — Next-generation genome browser CLI.
+  * [JBrowse 2](/containers/jbrowse2) — Next-generation genome browser CLI.
   * [Spindle](/containers/spindle) — Rust and WebAssembly genome browser, served as a local web application.
 
 ### 8. Utilities, Runtimes & AI Tools
 * **Genomic Utilities:**
   * [samtools](/containers/samtools) — Process SAM, BAM, and CRAM alignment files.
   * [bedtools](/containers/bedtools) — Suite of utilities for feature manipulation and overlap analysis.
-  * [bedGraphToBigWig](/containers/bedgraphtobigwig) — Convert bedGraph tracks to bigWig format.
+  * [bedGraphToBigWig](/containers/bedGraphToBigWig) — Convert bedGraph tracks to bigWig format.
   * [tabix](/containers/tabix) — Generic indexer for TAB-delimited genomic position files.
   * [Jellyfish](/containers/jellyfish) — Fast, memory-efficient k-mer counting.
   * [Primer3](/containers/primer3) — Design PCR primers and flanking oligonucleotides.
 * **Base Images & Libraries:**
   * [biocontainers](/containers/biocontainers) — Base image for BioDocker/BioContainers distributions.
-  * [Python](/containers/python) — Free-threaded Python builds (GIL-disabled).
+  * [Python](/containers/Python) — Free-threaded Python builds (GIL-disabled).
   * [Biopython](/containers/biopython) — Python library for computational biology.
   * [pyBigWig](/containers/pyBigWig) — Python library for reading and writing bigWig files.
   * [Dask](/containers/dask) — Library for parallel computing in Python.
@@ -148,7 +148,7 @@ The original BioContainers project contains many containers that are over five y
 
 #### How do I use a container? 
 
-You can use it from source and build a docker image. If you don't want to build the image yourself, you can pull it from [Docker Hub](https://hub.docker.com/repositories/dnalinux).
+You can use it from source and build a docker image. If you don't want to build the image yourself, you can pull it from [Docker Hub](https://hub.docker.com/u/dnalinux).
 Once you have the image, you can run it to instanciate a container.
 
 #### How do I build a docker image?
@@ -161,7 +161,7 @@ docker build -t name .
 
 #### How do I pull a docker image?
 
-Search for the docker image you want in [Docker Hub](https://hub.docker.com/repositories/dnalinux), select the version and run:
+Search for the docker image you want in [Docker Hub](https://hub.docker.com/u/dnalinux), select the version and run:
 
 ```
 docker pull dnalinux/bwa
