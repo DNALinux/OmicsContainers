@@ -72,7 +72,7 @@ samclip	1.0.0	Filter SAM alignments for soft and hard clipped ends	GPL-3.0-only
 samtools	1.25-src	Process SAM, BAM, and CRAM alignment files	MIT/Expat
 science-api	1.4.0	HTTP API clients for 32 bioinformatics databases and services, from the Google DeepMind science-skills collection	Apache-2.0
 scrnaseq_r_workflow	1.0.0	R environment for single-cell RNA-seq integration and clustering	Apache-2.0
-single-cell-rna-qc	1.0.0	Python QC pipeline for single-cell RNA-seq data using scanpy/scverse best practices	Apache-2.0
+single-cell-rna-qc	1.0.1	Python QC pipeline for single-cell RNA-seq data using scanpy/scverse best practices	Apache-2.0
 spades	4.3.0-src	Genome assembler for isolate and single-cell datasets	GPL-2.0-or-later
 spindle	0.2.0-src	Rust and WebAssembly genome browser, served as a local web application	Apache-2.0
 sra-toolkit	3.4.1-bin	Download and convert sequencing data from the NCBI Sequence Read Archive	Public Domain

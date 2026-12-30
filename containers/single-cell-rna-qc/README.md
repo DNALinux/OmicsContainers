@@ -16,14 +16,15 @@ This container packages the QC workflow from the Anthropic knowledge-work-plugin
 
 Docker Hub repository: https://hub.docker.com/r/dnalinux/single-cell-rna-qc
 
-- **`dnalinux/single-cell-rna-qc:latest`** — currently points to `1.0.0`
-- **`dnalinux/single-cell-rna-qc:1.0.0`** — scanpy-based QC pipeline. Multi-arch (`linux/amd64`, `linux/arm64`).
+- **`dnalinux/single-cell-rna-qc:latest`** — currently points to `1.0.1`
+- **`dnalinux/single-cell-rna-qc:1.0.1`** — scanpy-based QC pipeline. Pins pandas 2.2.3, which fixes saving the `.h5ad` results. Multi-arch (`linux/amd64`, `linux/arm64`).
+- **`dnalinux/single-cell-rna-qc:1.0.0`** — do not use: it fails when saving the `.h5ad` results. Multi-arch (`linux/amd64`, `linux/arm64`).
 
 ## Building the image
 
 ```bash
-cd containers/single-cell-rna-qc/1.0.0
-docker build -t single-cell-rna-qc:1.0.0 .
+cd containers/single-cell-rna-qc/1.0.1
+docker build -t single-cell-rna-qc:1.0.1 .
 ```
 
 ## Usage
@@ -33,17 +34,17 @@ Mount the directory containing your input file and pass the input path relative 
 ```bash
 docker run -it --rm \
   -v /path/to/data:/data \
-  dnalinux/single-cell-rna-qc:1.0.0 \
+  dnalinux/single-cell-rna-qc:1.0.1 \
   /data/input.h5ad
 ```
 
-For 10X Genomics `.h5` files:
+For 10X Genomics `.h5` files (use the filtered matrix: the empty droplets in the raw one distort the limits):
 
 ```bash
 docker run -it --rm \
   -v /path/to/data:/data \
-  dnalinux/single-cell-rna-qc:1.0.0 \
-  /data/raw_feature_bc_matrix.h5
+  dnalinux/single-cell-rna-qc:1.0.1 \
+  /data/filtered_feature_bc_matrix.h5
 ```
 
 Results are written to `<input_basename>_qc_results/` under `/data` (i.e., in your mounted host directory).
@@ -53,7 +54,7 @@ Results are written to `<input_basename>_qc_results/` under `/data` (i.e., in yo
 ```bash
 docker run -it --rm \
   -v /path/to/data:/data \
-  dnalinux/single-cell-rna-qc:1.0.0 \
+  dnalinux/single-cell-rna-qc:1.0.1 \
   /data/input.h5ad \
   --mad-counts 4 \
   --mad-genes 4 \
@@ -64,7 +65,7 @@ docker run -it --rm \
 Run with `--help` to see all options:
 
 ```bash
-docker run -it --rm dnalinux/single-cell-rna-qc:1.0.0 --help
+docker run -it --rm dnalinux/single-cell-rna-qc:1.0.1 --help
 ```
 
 ## Outputs
